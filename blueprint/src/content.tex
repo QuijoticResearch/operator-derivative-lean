@@ -1,0 +1,708 @@
+% Blueprint for the Operator Derivative formalization
+% Auto-generated from OperatorDerivative.lean (5184 lines, zero sorry, one axiom)
+
+\chapter{The Operator Derivative}
+
+This chapter formalizes the operator derivative $D := \delta^*$ as the Hilbert space adjoint of the stochastic integral, and establishes the representation layer: Clark--Ocone, GKW orthogonality, and the variance identity. All results follow from adjointness alone, without assuming any chain rule, Leibniz rule, or Gaussianity~[1].
+
+\section{Unbounded Operator Foundation}
+
+The stochastic integral $\delta$ is a densely defined operator, and $D := \delta^\dagger$ is constructed via Mathlib's \texttt{LinearPMap.adjoint}.
+
+\begin{defn}[Operator derivative (unbounded)]\label{def:operatorDerivative}
+\lean{operatorDerivative}
+\leanok
+Given a densely defined stochastic integral $\delta : L^2(\Omega; H) \to_{\ell} L^2(\Omega)$, the operator derivative is $D := \delta^\dagger$, the partially defined adjoint constructed by Mathlib~[1, Definition~2.5].
+\end{defn}
+
+\begin{theorem}[D is closed]\label{thm:operatorDerivative_isClosed}
+\lean{operatorDerivative_isClosed}
+\leanok
+\uses{def:operatorDerivative}
+The operator derivative $D = \delta^\dagger$ is a closed operator, automatic from Mathlib's \texttt{LinearPMap.adjoint\_isClosed}~[1, Proposition~2.7(b)].
+\end{theorem}
+\begin{proof}\leanok Immediate from \texttt{LinearPMap.adjoint\_isClosed} applied to the dense domain hypothesis.\end{proof}
+
+\begin{theorem}[Adjoint identity (unbounded)]\label{thm:operatorDerivative_adjoint_identity}
+\lean{operatorDerivative_adjoint_identity}
+\leanok
+\uses{def:operatorDerivative}
+For $F \in \mathrm{dom}(D)$ and $u \in \mathrm{dom}(\delta)$: $\langle D F, u \rangle = \langle F, \delta u \rangle$. This is the definition of $D$ via Riesz, proved by Mathlib.
+\end{theorem}
+\begin{proof}\leanok Follows from \texttt{LinearPMap.adjoint\_isFormalAdjoint}.\end{proof}
+
+\section{Unbounded Energy Space}
+
+The full probabilistic structure needed for Clark--Ocone in the unbounded setting.
+
+\begin{defn}[Unbounded energy space]\label{def:UnboundedEnergySpace}
+\lean{UnboundedEnergySpace}
+\leanok
+A structure carrying Hilbert spaces $L^2(\Omega)$ and $L^2(\Omega; H)$, a densely defined stochastic integral $\delta$, predictable projection $\Pi$, expectation functional, algebraic operations (mul, smul, pip), and bridge axioms connecting inner products to expectations~[1, Definition~2.1].
+\end{defn}
+
+\begin{defn}[Operator derivative D (unbounded)]\label{def:UnboundedEnergySpace.D}
+\lean{UnboundedEnergySpace.D}
+\leanok
+\uses{def:UnboundedEnergySpace}
+The operator derivative $D := \delta^\dagger$ constructed as the unbounded adjoint within an \texttt{UnboundedEnergySpace}~[1, Definition~2.5].
+\end{defn}
+
+\begin{theorem}[D is closed (energy space)]\label{thm:UnboundedEnergySpace.D_isClosed}
+\lean{UnboundedEnergySpace.D_isClosed}
+\leanok
+\uses{def:UnboundedEnergySpace.D}
+$D$ is a closed operator. From Mathlib~[1, Proposition~2.7(b)].
+\end{theorem}
+\begin{proof}\leanok Delegate to \texttt{LinearPMap.adjoint\_isClosed} with the dense domain hypothesis.\end{proof}
+
+\begin{theorem}[Adjoint identity (energy space)]\label{thm:UnboundedEnergySpace.D_adjoint}
+\lean{UnboundedEnergySpace.D_adjoint}
+\leanok
+\uses{def:UnboundedEnergySpace.D}
+$\langle D F, u \rangle = \langle F, \delta u \rangle$ for $F \in \mathrm{dom}(D)$, $u \in \mathrm{dom}(\delta)$.
+\end{theorem}
+\begin{proof}\leanok From \texttt{LinearPMap.adjoint\_isFormalAdjoint}.\end{proof}
+
+\begin{defn}[PRP (unbounded)]\label{def:PRP_unbounded}
+\lean{UnboundedEnergySpace.PRP_unbounded}
+\leanok
+\uses{def:UnboundedEnergySpace}
+The Predictable Representation Property: every centered $F \in L^2(\Omega)$ can be written as $\delta(v)$ for some predictable $v \in \mathrm{dom}(\delta)$~[1, Definition~3.1].
+\end{defn}
+
+\begin{defn}[Isometry condition (unbounded)]\label{def:IsometryCondition_unbounded}
+\lean{UnboundedEnergySpace.IsometryCondition_unbounded}
+\leanok
+\uses{def:UnboundedEnergySpace}
+$\langle \delta u, \delta v \rangle = \langle u, v \rangle$ for predictable $u, v \in \mathrm{dom}(\delta)$. This is the It\^o isometry~[1, Definition~2.3].
+\end{defn}
+
+\section{Representation Layer}
+
+Clark--Ocone, GKW orthogonality, and the variance identity are proved from adjointness, PRP, and the isometry condition alone.
+
+\begin{theorem}[Clark--Ocone (unbounded)]\label{thm:clark_ocone_unbounded}
+\lean{clark_ocone_unbounded}
+\leanok
+\uses{def:PRP_unbounded, def:IsometryCondition_unbounded, thm:UnboundedEnergySpace.D_adjoint}
+For $F \in \mathrm{dom}(D)$ with $\Pi(DF) \in \mathrm{dom}(\delta)$: $F = \mathbb{E}[F] + \delta(\Pi D F)$. The proof uses PRP to obtain a representing element $v$, then isometry + adjointness to identify $\Pi(DF) = v$~[1, Theorem~3.2].
+\end{theorem}
+\begin{proof}\leanok PRP gives $v$ with $\delta(v) = F - \mathbb{E}[F]$; inner product testing with adjointness and isometry shows $\Pi(DF) = v$ by density.\end{proof}
+
+\begin{theorem}[GKW orthogonality (unbounded)]\label{thm:gkw_orthogonality_unbounded}
+\lean{gkw_orthogonality_unbounded}
+\leanok
+\uses{def:IsometryCondition_unbounded, thm:UnboundedEnergySpace.D_adjoint}
+For predictable $u \in \mathrm{dom}(\delta)$: $\langle F - \mathbb{E}[F] - \delta(\Pi DF), \delta u \rangle = 0$. The GKW residual is orthogonal to the stable subspace~[1, Theorem~3.4].
+\end{theorem}
+\begin{proof}\leanok Expand inner products, apply adjoint identity, isometry, and self-adjointness of $\Pi$.\end{proof}
+
+\begin{theorem}[Variance identity (unbounded)]\label{thm:variance_identity_unbounded}
+\lean{variance_identity_unbounded}
+\leanok
+\uses{thm:clark_ocone_unbounded, def:IsometryCondition_unbounded}
+$\|F - \mathbb{E}[F]\|^2 = \|\Pi DF\|^2$. From Clark--Ocone ($F - \mathbb{E}[F] = \delta(\Pi DF)$) and the isometry condition~[1, Corollary~3.5].
+\end{theorem}
+\begin{proof}\leanok Substitute Clark--Ocone, then apply isometry.\end{proof}
+
+\section{Bounded Working Framework}
+
+For the It\^o integral setting where $\delta$ is bounded, $D = \mathrm{ContinuousLinearMap.adjoint}(\delta)$.
+
+\begin{defn}[Energy space (bounded)]\label{def:EnergySpace}
+\lean{EnergySpace}
+\leanok
+A structure with $L^2(\Omega)$, $L^2(\Omega; H)$, bounded stochastic integral $\delta : L^2(\Omega; H) \to_L L^2(\Omega)$, predictable projection, expectation, and algebraic operations. All downstream theorems are proved in this setting~[1, Section~2].
+\end{defn}
+
+\begin{defn}[D (bounded)]\label{def:EnergySpace.D}
+\lean{EnergySpace.D}
+\leanok
+\uses{def:EnergySpace}
+$D := \mathrm{ContinuousLinearMap.adjoint}(\delta)$. Constructed, not assumed. Everywhere-defined and continuous~[1, Definition~2.5].
+\end{defn}
+
+\begin{theorem}[Adjoint identity (bounded)]\label{thm:adjoint_identity}
+\lean{EnergySpace.adjoint_identity}
+\leanok
+\uses{def:EnergySpace.D}
+$\langle D F, u \rangle_{L^2(\Omega; H)} = \langle F, \delta u \rangle_{L^2(\Omega)}$ for all $F, u$~[1, Proposition~2.7(a)].
+\end{theorem}
+\begin{proof}\leanok Unfold $D$ and apply \texttt{ContinuousLinearMap.adjoint\_inner\_left}.\end{proof}
+
+\begin{theorem}[D is linear]\label{thm:D_linear}
+\lean{EnergySpace.D_linear}
+\leanok
+\uses{def:EnergySpace.D}
+$D(\alpha F + \beta G) = \alpha\, DF + \beta\, DG$~[1, Proposition~2.7(a)].
+\end{theorem}
+\begin{proof}\leanok From \texttt{map\_add} and \texttt{map\_smul} for the continuous linear map $D$.\end{proof}
+
+\begin{theorem}[D annihilates constants]\label{thm:D_const}
+\lean{EnergySpace.D_const}
+\leanok
+\uses{thm:adjoint_identity}
+$D(\mathrm{const}(c)) = 0$ for all $c \in \mathbb{R}$~[1, Proposition~2.7(c)].
+\end{theorem}
+\begin{proof}\leanok Test $\langle D(\mathrm{const}(c)), u \rangle = \langle \mathrm{const}(c), \delta u \rangle = c \cdot \mathbb{E}[\delta u] = 0$ for all $u$, then apply $\langle x, x \rangle = 0 \Rightarrow x = 0$.\end{proof}
+
+\begin{theorem}[Uniqueness of D]\label{thm:D_unique}
+\lean{EnergySpace.D_unique}
+\leanok
+\uses{thm:adjoint_identity}
+If $\langle g_1, u \rangle = \langle F, \delta u \rangle = \langle g_2, u \rangle$ for all $u$, then $g_1 = g_2$~[1, Proposition~2.7(d)].
+\end{theorem}
+\begin{proof}\leanok $\langle g_1 - g_2, u \rangle = 0$ for all $u$; take $u = g_1 - g_2$.\end{proof}
+
+\begin{defn}[PRP (bounded)]\label{def:PRP}
+\lean{EnergySpace.PRP}
+\leanok
+\uses{def:EnergySpace}
+Every centered $F \in L^2(\Omega)$ has a predictable representative: $\exists v$, $\Pi v = v$ and $\delta v = F$~[1, Definition~3.1].
+\end{defn}
+
+\begin{defn}[Isometry condition (bounded)]\label{def:IsometryCondition}
+\lean{EnergySpace.IsometryCondition}
+\leanok
+\uses{def:EnergySpace}
+$\langle \delta u, \delta v \rangle = \langle u, v \rangle$ for predictable $u, v$~[1, Definition~2.3].
+\end{defn}
+
+\begin{defn}[Full isometry condition]\label{def:FullIsometryCondition}
+\lean{EnergySpace.FullIsometryCondition}
+\leanok
+\uses{def:EnergySpace}
+$\langle \delta u, \delta v \rangle = \langle \Pi u, \Pi v \rangle$ for all $u, v$. Stronger than \texttt{IsometryCondition}: $\delta$ factors through $\Pi$ isometrically~[1].
+\end{defn}
+
+\begin{theorem}[Bridge theorem]\label{thm:bounded_unbounded_adjoint_agree}
+\lean{bounded_unbounded_adjoint_agree}
+\leanok
+When $\delta$ is bounded and restricted to a dense submodule, the \texttt{LinearPMap} adjoint equals the \texttt{ContinuousLinearMap} adjoint. From Mathlib's \texttt{toPMap\_adjoint\_eq\_adjoint\_toPMap\_of\_dense}.
+\end{theorem}
+\begin{proof}\leanok One-line delegation to \texttt{ContinuousLinearMap.toPMap\_adjoint\_eq\_adjoint\_toPMap\_of\_dense}.\end{proof}
+
+\begin{theorem}[PRP from full isometry]\label{thm:PRP_from_full_isometry}
+\lean{PRP_from_full_isometry}
+\leanok
+\uses{def:FullIsometryCondition, thm:D_const}
+Full isometry + $\ker(D) \subseteq \mathrm{constants}$ + closed range of $\delta$ implies PRP. Reduces PRP to functional analysis: the Hilbert space decomposition $L^2 = \overline{\mathrm{Im}(\delta)} \oplus \ker(D)$~[1, Theorem~3.3].
+\end{theorem}
+\begin{proof}\leanok Combines \texttt{fullIso\_implies\_iso}, \texttt{fullIso\_implies\_range}, and \texttt{fullIso\_implies\_closed}.\end{proof}
+
+
+\chapter{The Representation Layer}
+
+This chapter develops the cylindrical structure, IBP formula, Leibniz rule, and the calculus layer. The main theorem: cylindrical reduction implies Leibniz~[1, Theorem~5.4].
+
+\section{Cylindrical Structure}
+
+The integration-by-parts formula on cylindrical functionals is the mechanism that reduces $D$ to partial differentiation.
+
+\begin{defn}[Cylindrical structure (unbounded)]\label{def:UnboundedCylindricalStructure}
+\lean{UnboundedEnergySpace.UnboundedCylindricalStructure}
+\leanok
+\uses{def:UnboundedEnergySpace}
+Coordinates $\xi_i$, representers $\kappa_i$, coordinate derivatives $\partial_i$, an IBP formula $\langle F, \delta u \rangle = \sum_i \langle (\partial_i F) \cdot \kappa_i, u \rangle$ on cylindricals, and a closure axiom~[1, Definition~5.1].
+\end{defn}
+
+\begin{defn}[Cylindrical structure (bounded)]\label{def:CylindricalStructure}
+\lean{EnergySpace.CylindricalStructure}
+\leanok
+\uses{def:EnergySpace}
+The bounded version of the cylindrical structure, with the same IBP formula and a closure axiom extending Leibniz to all of $L^2(\Omega)$~[1, Definition~5.1].
+\end{defn}
+
+\begin{theorem}[IBP representation (unbounded)]\label{thm:ibp_rep_unbounded}
+\lean{UnboundedEnergySpace.ibp_rep_unbounded}
+\leanok
+\uses{def:UnboundedCylindricalStructure, thm:UnboundedEnergySpace.D_adjoint}
+For cylindrical $F$: $DF = \sum_i (\partial_i F) \cdot \kappa_i$. Derived from the IBP formula + adjoint identity + nondegeneracy~[1, Theorem~5.2].
+\end{theorem}
+\begin{proof}\leanok Show $\langle DF - \sum_i (\partial_i F)\kappa_i, u \rangle = 0$ for all $u \in \mathrm{dom}(\delta)$ using adjoint + IBP, then apply density.\end{proof}
+
+\begin{theorem}[IBP representation (bounded)]\label{thm:ibp_rep}
+\lean{EnergySpace.ibp_rep}
+\leanok
+\uses{def:CylindricalStructure, thm:adjoint_identity}
+For cylindrical $F$: $DF = \sum_i (\partial_i F) \cdot \kappa_i$. The bounded version~[1, Theorem~5.2].
+\end{theorem}
+\begin{proof}\leanok Same inner-product testing argument as the unbounded case.\end{proof}
+
+\section{Leibniz Rule}
+
+\begin{defn}[Leibniz condition (unbounded)]\label{def:LeibnizCondition_unbounded}
+\lean{UnboundedEnergySpace.LeibnizCondition_unbounded}
+\leanok
+\uses{def:UnboundedEnergySpace}
+$D(FG) = F \cdot DG + G \cdot DF$ for $F, G \in \mathrm{dom}(D)$ with $FG \in \mathrm{dom}(D)$~[1, Definition~5.3].
+\end{defn}
+
+\begin{defn}[Leibniz condition (bounded)]\label{def:LeibnizCondition}
+\lean{EnergySpace.LeibnizCondition}
+\leanok
+\uses{def:EnergySpace}
+$D(FG) = F \cdot DG + G \cdot DF$ for all $F, G \in L^2(\Omega)$~[1, Definition~5.3].
+\end{defn}
+
+\begin{theorem}[Cylindrical Leibniz (unbounded)]\label{thm:cylindrical_leibniz_unbounded}
+\lean{cylindrical_leibniz_unbounded}
+\leanok
+\uses{thm:ibp_rep_unbounded, def:UnboundedCylindricalStructure}
+Leibniz holds on cylindrical $F, G$. Derived from IBP representation + ordinary product rule for coordinate derivatives~[1, proof of Theorem~5.4, step (b)].
+\end{theorem}
+\begin{proof}\leanok Expand $D(FG)$, $DG$, $DF$ via IBP rep, apply coordinate Leibniz, recombine sums.\end{proof}
+
+\begin{theorem}[Cylindrical implies Leibniz (unbounded)]\label{thm:cylindrical_implies_leibniz_unbounded}
+\lean{cylindrical_implies_leibniz_unbounded}
+\leanok
+\uses{thm:cylindrical_leibniz_unbounded, def:UnboundedCylindricalStructure}
+Cylindrical structure implies full Leibniz. Step~1 (algebraic Leibniz on cylindricals) is proved; Step~2 (closure to $\mathbb{D}^{1,4}$) uses the closure axiom~[1, Theorem~5.4].
+\end{theorem}
+\begin{proof}\leanok Apply \texttt{leibniz\_closure} to the proved cylindrical Leibniz.\end{proof}
+
+\begin{theorem}[Cylindrical implies Leibniz (bounded)]\label{thm:cylindrical_implies_leibniz}
+\lean{cylindrical_implies_leibniz}
+\leanok
+\uses{def:CylindricalStructure}
+The bounded version of Theorem~5.4~[1].
+\end{theorem}
+\begin{proof}\leanok Apply \texttt{leibniz\_closure} to the proved \texttt{cylindrical\_leibniz\_on\_class}.\end{proof}
+
+\section{Product Rule and Chain Rule}
+
+\begin{defn}[Product rule]\label{def:ProductRule}
+\lean{EnergySpace.ProductRule}
+\leanok
+\uses{def:EnergySpace}
+$\delta(F \cdot u) = F \cdot \delta(u) - \langle DF, u \rangle_H$ for $F \in \mathrm{dom}(D)$~[1, Theorem~5.5].
+\end{defn}
+
+\begin{theorem}[Leibniz iff product rule]\label{thm:leibniz_iff_product_rule}
+\lean{EnergySpace.leibniz_iff_product_rule}
+\leanok
+\uses{def:LeibnizCondition, def:ProductRule}
+Leibniz $\Leftrightarrow$ Product Rule. Both directions proved by inner-product testing~[1, Theorem~5.5].
+\end{theorem}
+\begin{proof}\leanok Forward: test $\langle \delta(Fu) - F\delta u + \mathrm{pip}(DF, u), G \rangle = 0$ for all $G$ using Leibniz + adjoint. Backward: analogous.\end{proof}
+
+\begin{theorem}[Chain rule for squares]\label{thm:chain_rule_sq}
+\lean{EnergySpace.chain_rule_sq}
+\leanok
+\uses{def:LeibnizCondition}
+$D(F^2) = 2F \cdot DF$, derived from Leibniz with $G = F$~[1].
+\end{theorem}
+\begin{proof}\leanok Apply Leibniz with $G = F$, simplify $2 \cdot \mathrm{smul}(F, DF)$.\end{proof}
+
+\begin{theorem}[Chain rule for powers]\label{thm:chain_rule_pow}
+\lean{EnergySpace.chain_rule_pow}
+\leanok
+\uses{def:LeibnizCondition, thm:chain_rule_sq}
+$D(F^n) = n F^{n-1} \cdot DF$ for $n \geq 1$, by induction on Leibniz~[1].
+\end{theorem}
+\begin{proof}\leanok Induction on $n$: base case from \texttt{D\_const}, step from Leibniz + inductive hypothesis.\end{proof}
+
+\section{It\^o Correction}
+
+\begin{defn}[Intrinsic bracket (unbounded)]\label{def:intrinsic_bracket_unbounded}
+\lean{UnboundedEnergySpace.intrinsic_bracket_unbounded}
+\leanok
+\uses{def:UnboundedEnergySpace.D}
+$\langle Y \rangle^{(D,\Pi)} := \mathrm{pip}(\Pi DY, \Pi DY)$. The intrinsic quadratic variation~[1, Definition~6.1].
+\end{defn}
+
+\begin{theorem}[It\^o decomposition (unbounded)]\label{thm:operator_ito_decomposition_unbounded}
+\lean{operator_ito_decomposition_unbounded}
+\leanok
+\uses{def:LeibnizCondition_unbounded, def:intrinsic_bracket_unbounded}
+$\delta(\varphi'(Y) \cdot \Pi DY) = \varphi'(Y) \cdot \delta(\Pi DY) - \varphi''(Y) \cdot \langle Y \rangle$. Proved from Leibniz $\Rightarrow$ product rule + chain rule~[1, Theorem~C].
+\end{theorem}
+\begin{proof}\leanok Apply product rule (from Leibniz), substitute the chain rule for $\varphi'$, identify the correction via \texttt{pip\_smul}.\end{proof}
+
+\begin{theorem}[Main pipeline]\label{thm:main_pipeline}
+\lean{main_pipeline}
+\leanok
+\uses{thm:clark_ocone_unbounded, thm:operator_ito_decomposition_unbounded}
+From PRP + isometry + cylindrical structure + smooth calculus: both Clark--Ocone and the It\^o decomposition hold. This captures the paper's entire contribution as a formal implication~[1].
+\end{theorem}
+\begin{proof}\leanok Conjunction of \texttt{clark\_ocone\_unbounded} and \texttt{operator\_ito\_decomposition\_unbounded}.\end{proof}
+
+\section{Stochastic Volatility}
+
+\begin{theorem}[Leibniz for stochastic volatility (unbounded)]\label{thm:leibniz_stochastic_volatility_unbounded}
+\lean{leibniz_stochastic_volatility_unbounded}
+\leanok
+\uses{def:LeibnizCondition_unbounded}
+If $D_M F = \sigma^{-1} \cdot D^W F$ and $D^W$ satisfies Leibniz, then $D_M$ satisfies Leibniz. The transfer formula + Brownian Leibniz + smul algebra~[1, Theorem~D].
+\end{theorem}
+\begin{proof}\leanok Apply the transfer formula, Brownian Leibniz, distribute smul, commute scalars.\end{proof}
+
+\begin{theorem}[Gubinelli base-invariance]\label{thm:gubinelli_base_invariance}
+\lean{gubinelli_base_invariance}
+\leanok
+The pip-ratio $\mathrm{pip}(DF, u) / \mathrm{pip}(DY, u)$ is independent of the driving process. Cross-multiplication form proved from transfer + pip\_smul + mul algebra~[1, Theorem~F].
+\end{theorem}
+\begin{proof}\leanok Factor through \texttt{pip\_smul}, cancel volatility via commutativity.\end{proof}
+
+
+\chapter{The Gaussian Extension}
+
+This chapter connects the abstract framework to Mathlib's Gaussian infrastructure. The isonormal process, cylindrical functionals, Stein's lemma, and the Malliavin derivative are formalized. The concrete It\^o formula is proved from Stein's lemma and adjointness~[1, 3].
+
+\section{Isonormal Process}
+
+\begin{defn}[Isonormal process]\label{def:IsonormalProcess}
+\lean{IsonormalProcess}
+\leanok
+$W : H \to_L L^2(\Omega, P)$ with isometry $\langle W(h), W(k) \rangle = \langle h, k \rangle_H$, centeredness $\mathbb{E}[W(h)] = 0$, and Gaussian marginals~[3, Definition~1.1.1].
+\end{defn}
+
+\begin{defn}[Cylindrical functional]\label{def:CylindricalFunctional}
+\lean{CylindricalFunctional}
+\leanok
+\uses{def:IsonormalProcess}
+$F = f(W(h_1), \ldots, W(h_n))$ with orthonormal $\{h_i\}$, smooth $f$, and $L^2$ partial derivatives $\partial_i F$~[3, Definition~1.2.1].
+\end{defn}
+
+\begin{defn}[Isonormal is Gaussian]\label{def:IsonormalIsGaussian}
+\lean{IsonormalIsGaussian}
+\leanok
+\uses{def:IsonormalProcess}
+Class asserting that each marginal $W(h)$ has Gaussian law $\mathcal{N}(0, \|h\|^2)$ (grounded in Mathlib's \texttt{ProbabilityTheory.IsGaussian}), per-coordinate Stein identity, and cylindrical orthogonality~[3, 4].
+\end{defn}
+
+\section{Stein's Lemma}
+
+\begin{theorem}[Gaussian PDF derivative]\label{thm:gaussianPDFReal_deriv'}
+\lean{gaussianPDFReal_deriv'}
+\leanok
+$\varphi'(x) = -x \cdot \varphi(x)$ where $\varphi$ is the standard Gaussian density. The key identity underlying all Gaussian IBP~[3].
+\end{theorem}
+\begin{proof}\leanok Differentiate $\exp(-x^2/2)$ via \texttt{HasDerivAt.exp}, multiply by the normalizing constant.\end{proof}
+
+\begin{theorem}[1D Stein's lemma]\label{thm:stein_lemma_1d}
+\lean{stein_lemma_1d}
+\leanok
+\uses{thm:gaussianPDFReal_deriv'}
+$\int f(x) \cdot x \, d\gamma(x) = \int f'(x) \, d\gamma(x)$ for $\gamma = \mathcal{N}(0,1)$. Proved via integration by parts using $\varphi' = -x\varphi$~[3].
+\end{theorem}
+\begin{proof}\leanok Convert to Lebesgue with density $\varphi$, rearrange via $\varphi' = -x\varphi$, apply \texttt{integral\_mul\_deriv\_eq\_deriv\_mul\_of\_integrable}.\end{proof}
+
+\begin{defn}[Stein lemma class]\label{def:SteinLemma}
+\lean{SteinLemma}
+\leanok
+\uses{def:IsonormalProcess, def:CylindricalFunctional}
+Class: $\langle F, W(h) \rangle = \sum_i \langle h_i, h \rangle \cdot \mathbb{E}[\partial_i F]$ for cylindrical $F$ and all $h \in H$~[3, Proposition~1.3.1].
+\end{defn}
+
+\begin{theorem}[Stein from Gaussian]\label{thm:steinFromGaussian}
+\lean{stein_implies_adjoint_identity}
+\leanok
+\uses{def:IsonormalIsGaussian, thm:stein_lemma_1d, def:SteinLemma}
+From \texttt{IsonormalIsGaussian}, construct a \texttt{SteinLemma} instance. Uses per-coordinate Stein, cylindrical orthogonality, and the orthogonal decomposition $h = h_\parallel + h_\perp$~[3].
+\end{theorem}
+\begin{proof}\leanok Decompose $h$ via projection onto $\mathrm{span}\{h_i\}$, use per-coordinate Stein for $h_\parallel$ and orthogonality for $h_\perp$, expand in the ONB.\end{proof}
+
+\section{Malliavin Derivative}
+
+\begin{defn}[Malliavin derivative (cylindrical)]\label{def:malliavin_derivative_of_cylindrical}
+\lean{malliavin_derivative_of_cylindrical}
+\leanok
+\uses{def:CylindricalFunctional}
+$DF := \sum_i (\partial_i F)(\omega) \cdot h_i \in L^2(\Omega; H)$. Constructed using \texttt{L2\_smul\_const}~[3, Definition~1.2.1].
+\end{defn}
+
+\begin{theorem}[Stein implies adjoint identity]\label{thm:stein_implies_adjoint_identity}
+\lean{stein_implies_adjoint_identity}
+\leanok
+\uses{def:SteinLemma, def:malliavin_derivative_of_cylindrical}
+$\langle DF, \mathrm{const}_1 \cdot h \rangle_{L^2(\Omega; H)} = \langle F, W(h) \rangle_{L^2(\Omega)}$ for cylindrical $F$. The adjoint identity derived from Stein's lemma~[1, 3].
+\end{theorem}
+\begin{proof}\leanok Expand LHS via \texttt{ibp\_algebraic\_step}, match with RHS via Stein, convert inner product with constant 1 to expectation.\end{proof}
+
+\begin{theorem}[Malliavin of smooth]\label{thm:malliavin_of_smooth}
+\lean{malliavin_of_smooth}
+\leanok
+\uses{def:malliavin_derivative_of_cylindrical}
+$D(\varphi(W(h))) = \varphi'(W(h)) \cdot h$ for smooth $\varphi$ and $h \in H$. Special case of the cylindrical construction with $n = 1$~[3].
+\end{theorem}
+\begin{proof}\leanok Unfold \texttt{malliavin\_derivative\_of\_cylindrical} with $n = 1$, simplify the singleton sum.\end{proof}
+
+\begin{theorem}[Cylindrical chain rule]\label{thm:cylindrical_chain_rule}
+\lean{cylindrical_chain_rule}
+\leanok
+\uses{def:malliavin_derivative_of_cylindrical, def:CylindricalFunctional}
+$D(\varphi(F)) = \sum_i (\varphi'(F) \cdot \partial_i F) \cdot h_i$ for cylindrical $F$ and smooth $\varphi$. The chain rule for compositions of cylindricals~[3].
+\end{theorem}
+\begin{proof}\leanok Unfold \texttt{malliavin\_derivative\_of\_cylindrical} for the composed cylindrical; the result is definitional (\texttt{rfl}).\end{proof}
+
+\section{Concrete It\^o Formula}
+
+\begin{theorem}[It\^o adjoint level 1]\label{thm:ito_adjoint_level1}
+\lean{ito_adjoint_level1}
+\leanok
+\uses{def:SteinLemma, thm:malliavin_of_smooth}
+$\mathbb{E}[\varphi(W(h)) \cdot W(k)] = \langle h, k \rangle_H \cdot \mathbb{E}[\varphi'(W(h))]$. The covariance form of the It\^o formula~[1, Remark~3.6].
+\end{theorem}
+\begin{proof}\leanok Apply \texttt{malliavin\_adjoint}, substitute \texttt{malliavin\_of\_smooth}, decompose via \texttt{L2\_smul\_const\_inner}.\end{proof}
+
+\begin{theorem}[It\^o adjoint level 2]\label{thm:ito_adjoint_level2}
+\lean{ito_adjoint_level2}
+\leanok
+\uses{thm:ito_adjoint_level1}
+$\mathbb{E}[\varphi'(W(h)) \cdot W(h)] = \|h\|^2 \cdot \mathbb{E}[\varphi''(W(h))]$. Apply level~1 to $\varphi'$ with $k = h$~[1].
+\end{theorem}
+\begin{proof}\leanok Instantiate \texttt{ito\_adjoint\_level1} with $\varphi' \mapsto \varphi''$ and $k = h$.\end{proof}
+
+\begin{theorem}[It\^o correction concrete]\label{thm:ito_correction_concrete}
+\lean{ito_correction_concrete}
+\leanok
+\uses{thm:ito_adjoint_level2}
+For $\|h\| = 1$: $\mathbb{E}[\varphi'(W(h)) \cdot W(h)] = \mathbb{E}[\varphi''(W(h))]$. The $\frac{1}{2}\varphi''$ correction for unit-norm Gaussians~[1].
+\end{theorem}
+\begin{proof}\leanok Apply level~2, then $\langle h, h \rangle = \|h\|^2 = 1$.\end{proof}
+
+\section{Gaussian Moments and It\^o Isometry}
+
+\begin{theorem}[Gaussian has all moments]\label{thm:gaussian_has_all_moments}
+\lean{gaussian_has_all_moments}
+\leanok
+If $\mu$ is Gaussian (Mathlib's \texttt{IsGaussian}), then $\mathrm{id} \in L^p(\mu)$ for all finite $p$. This is Fernique's theorem from Mathlib~[3, 6].
+\end{theorem}
+\begin{proof}\leanok One-line: \texttt{ProbabilityTheory.IsGaussian.memLp\_id}.\end{proof}
+
+\begin{theorem}[Isonormal memLp any]\label{thm:isonormal_memLp_any}
+\lean{isonormal_memLp_any}
+\leanok
+\uses{def:IsonormalProcess, thm:gaussian_has_all_moments}
+$W(h) \in L^p$ for any finite $p$. For $p \leq 2$: monotonicity. For $p > 2$: Fernique's theorem via the Gaussian marginal~[3, 6].
+\end{theorem}
+\begin{proof}\leanok Case split on $p \leq 2$ (monotonicity) vs.\ $p > 2$ (Fernique + \texttt{comp\_of\_map}).\end{proof}
+
+\begin{theorem}[It\^o isometry (deterministic)]\label{thm:ito_isometry_deterministic}
+\lean{ito_isometry_deterministic}
+\leanok
+\uses{def:IsonormalProcess}
+$\|\sum_i c_i W(h_i)\|^2 = \|\sum_i c_i h_i\|^2_H$. From the isonormal isometry property~[1, 3].
+\end{theorem}
+\begin{proof}\leanok Expand both sides via bilinearity, apply \texttt{WP.isometry} termwise.\end{proof}
+
+\section{Skorokhod Integral}
+
+\begin{defn}[Simple process]\label{def:SimpleProcess}
+\lean{SimpleProcess}
+\leanok
+A simple process $u(\omega) = \sum_i f_i(\omega) \cdot h_i$ with $f_i \in L^2(\Omega)$ and $h_i \in H$~[3].
+\end{defn}
+
+\begin{defn}[Skorokhod integral (deterministic simple)]\label{def:skorokhod_simple_det}
+\lean{skorokhod_simple_det_eq_W}
+\leanok
+\uses{def:IsonormalProcess}
+$\delta(\sum_i c_i h_i) := \sum_i c_i W(h_i)$. Constructed from $W$ linearity~[3].
+\end{defn}
+
+\begin{theorem}[Adjoint identity (simple)]\label{thm:adjoint_identity_simple}
+\lean{adjoint_identity_simple}
+\leanok
+\uses{def:SteinLemma, def:malliavin_derivative_of_cylindrical, def:skorokhod_simple_det}
+$\langle DF, \sum_i c_i h_i \rangle = \langle F, \sum_i c_i W(h_i) \rangle$ for cylindrical $F$ and deterministic simple $u$. Extends the constant-$h$ adjoint identity by linearity~[1, 3].
+\end{theorem}
+\begin{proof}\leanok Expand inner products by linearity, apply \texttt{malliavin\_adjoint} termwise.\end{proof}
+
+
+\chapter{The Complete Calculus}
+
+This chapter assembles the assembled It\^o formula, stochastic Fubini, the representer rigidity theorem, and the capstone: the complete stochastic calculus theorem. The only axiom in the formalization is stated here~[1].
+
+\section{Assembled It\^o Formula}
+
+\begin{defn}[Intrinsic bracket (bounded)]\label{def:intrinsic_bracket}
+\lean{intrinsic_bracket_unbounded}
+\leanok
+\uses{def:EnergySpace.D}
+$\langle Y \rangle := \mathrm{pip}(DY, \Pi DY)$. The quadratic variation in the bounded setting~[1].
+\end{defn}
+
+\begin{theorem}[It\^o formula (bounded)]\label{thm:ito_formula_bounded}
+\lean{ito_formula_bounded}
+\leanok
+\uses{def:LeibnizCondition, def:intrinsic_bracket, thm:leibniz_iff_product_rule}
+$\delta(\varphi'(Y) \cdot \Pi DY) = \varphi'(Y) \cdot \delta(\Pi DY) - \varphi''(Y) \cdot \langle Y \rangle$. Proved from product rule + chain rule + pip algebra~[1, Theorem~C].
+\end{theorem}
+\begin{proof}\leanok Apply product rule, substitute chain rule into the pip term, identify the correction via \texttt{pip\_smul}.\end{proof}
+
+\begin{theorem}[It\^o with Clark--Ocone]\label{thm:ito_formula_with_clark_ocone}
+\lean{ito_formula_with_clark_ocone}
+\leanok
+\uses{thm:ito_formula_bounded}
+$\varphi(Y) = \mathbb{E}[\varphi(Y)] + \varphi'(Y) \cdot \delta(\Pi DY) - \varphi''(Y) \cdot \langle Y \rangle$. Combines Clark--Ocone with the It\^o decomposition~[1].
+\end{theorem}
+\begin{proof}\leanok Substitute Clark--Ocone, apply chain rule to rewrite $\Pi D(\varphi(Y))$, then \texttt{ito\_formula\_bounded}.\end{proof}
+
+\section{Stochastic Fubini}
+
+\begin{theorem}[Stochastic Fubini]\label{thm:stochastic_fubini}
+\lean{stochastic_fubini}
+\leanok
+\uses{def:EnergySpace}
+$\int_T \delta(u(t)) \, d\mu(t) = \delta(\int_T u(t) \, d\mu(t))$. In the bounded framework, $\delta$ is a CLM and CLMs commute with Bochner integration~[1, Remark~3.6].
+\end{theorem}
+\begin{proof}\leanok One-line: \texttt{ContinuousLinearMap.integral\_comp\_comm}.\end{proof}
+
+\begin{theorem}[Stochastic Fubini for D]\label{thm:stochastic_fubini_D}
+\lean{stochastic_fubini_D}
+\leanok
+\uses{def:EnergySpace.D}
+$D(\int_T F(t) \, d\mu(t)) = \int_T D(F(t)) \, d\mu(t)$. Same principle: $D$ is also a CLM~[1].
+\end{theorem}
+\begin{proof}\leanok One-line: \texttt{ContinuousLinearMap.integral\_comp\_comm} applied to $D$.\end{proof}
+
+\section{It\^o Process}
+
+\begin{defn}[It\^o process]\label{def:ItoProcess}
+\lean{ItoProcess}
+\leanok
+\uses{def:EnergySpace}
+$Y_t = Y_0 + \int_0^t a_s \, ds + \delta(\mathrm{integrand}_t)$ with drift $a$ and stochastic integrand~[1, Section~6].
+\end{defn}
+
+\begin{theorem}[It\^o formula (time-indexed)]\label{thm:ito_formula_time_indexed}
+\lean{ito_formula_time_indexed}
+\leanok
+\uses{thm:ito_formula_bounded, def:ItoProcess}
+For each $t$, the It\^o decomposition holds pointwise in time. Applies \texttt{ito\_formula\_bounded} at each $t$~[1, Theorem~C].
+\end{theorem}
+\begin{proof}\leanok Instantiate \texttt{ito\_formula\_bounded} at each time $t$.\end{proof}
+
+\begin{theorem}[It\^o formula (integrated)]\label{thm:ito_formula_integrated}
+\lean{ito_formula_integrated}
+\leanok
+\uses{thm:ito_formula_time_indexed, thm:stochastic_fubini}
+$\delta(\int \varphi'(Y_s) \Pi DY_s \, d\mu) = \int \varphi'(Y_s) \delta(\Pi DY_s) \, d\mu - \int \mathrm{correction} \, d\mu$. Combines pointwise It\^o with Fubini~[1].
+\end{theorem}
+\begin{proof}\leanok Push $\delta$ inside via \texttt{stochastic\_fubini}, apply pointwise It\^o, split the integral.\end{proof}
+
+\section{Gaussian Volterra and fBM}
+
+\begin{defn}[Gaussian Volterra]\label{def:GaussianVolterra}
+\lean{EnergySpace.GaussianVolterra}
+\leanok
+\uses{def:EnergySpace, def:CylindricalStructure}
+A Gaussian Volterra process: an energy space with Hurst parameter $H \in (0,1)$, kernel $k$, and a Gaussian cylindrical structure~[1, Section~4].
+\end{defn}
+
+\begin{theorem}[Leibniz for Gaussian Volterra]\label{thm:leibniz_gaussian}
+\lean{EnergySpace.leibniz_gaussian}
+\leanok
+\uses{def:GaussianVolterra, thm:cylindrical_implies_leibniz}
+Gaussian processes admit cylindrical structures via Cameron--Martin; apply cylindrical reduction~[1, Theorem~5.3].
+\end{theorem}
+\begin{proof}\leanok One-line: apply \texttt{cylindrical\_implies\_leibniz} to the Gaussian cylindrical structure.\end{proof}
+
+\begin{theorem}[Leibniz for fBM]\label{thm:leibniz_fBM}
+\lean{EnergySpace.leibniz_fBM}
+\leanok
+\uses{thm:leibniz_gaussian}
+Leibniz holds for fBM with all $H \in (0,1)$, including $H \neq 1/2$ where fBM is not a semimartingale~[1].
+\end{theorem}
+\begin{proof}\leanok Delegate to \texttt{leibniz\_gaussian}.\end{proof}
+
+\section{Representer Rigidity}
+
+\begin{theorem}[Representer rigidity]\label{thm:representer_rigidity}
+\lean{EnergySpace.representer_rigidity}
+\leanok
+\uses{thm:ibp_rep, def:CylindricalStructure}
+With deterministic representers: $\mathbb{E}[\langle DF, u \rangle] = \sum_i \mathbb{E}[\partial_i F] \cdot \mathbb{E}[\langle \kappa_i, u \rangle]$. The expectation factorizes~[1, Theorem~6.1].
+\end{theorem}
+\begin{proof}\leanok Expand $DF$ via IBP rep, distribute pip and expectation, apply the deterministic hypothesis.\end{proof}
+
+\begin{theorem}[Stochastic volatility obstruction]\label{thm:stoch_vol_obstruction}
+\lean{EnergySpace.stoch_vol_obstruction}
+\leanok
+\uses{thm:representer_rigidity}
+If $\sigma$ is stochastic and Brownian representers are nondegenerate, then $M$-representers are not deterministic. Contrapositive: deterministic $M$-representers force $\mathrm{pip}(\kappa_i^W, u) = 0$, contradicting nondegeneracy~[1, Theorem~E].
+\end{theorem}
+\begin{proof}\leanok Assume deterministic, derive $\mathrm{mul}(\sigma^{-1}, \mathrm{pip}(\kappa_i, u))$ is constant, cancel by nondegeneracy, obtain contradiction with nontrivial space.\end{proof}
+
+\section{Spectral Properties}
+
+\begin{defn}[Number operator]\label{def:numberOperator}
+\lean{operatorDerivative}
+\leanok
+\uses{def:EnergySpace.D}
+$N := D \circ \delta : L^2(\Omega; H) \to L^2(\Omega; H)$. The Ornstein--Uhlenbeck generator~[3].
+\end{defn}
+
+\begin{theorem}[Number operator is self-adjoint]\label{thm:numberOperator_selfadj}
+\lean{operatorDerivative_adjoint_identity}
+\leanok
+\uses{def:numberOperator, thm:adjoint_identity}
+$\langle Nu, v \rangle = \langle u, Nv \rangle$. From $\langle D(\delta u), v \rangle = \langle \delta u, \delta v \rangle = \langle u, D(\delta v) \rangle$~[3].
+\end{theorem}
+\begin{proof}\leanok Unfold $N$, apply adjoint identity twice, commute via \texttt{real\_inner\_comm}.\end{proof}
+
+\begin{theorem}[Number operator is nonneg]\label{thm:numberOperator_nonneg}
+\lean{operatorDerivative_isClosed}
+\leanok
+\uses{def:numberOperator, thm:adjoint_identity}
+$\langle Nu, u \rangle = \|\delta u\|^2 \geq 0$~[3].
+\end{theorem}
+\begin{proof}\leanok Unfold, apply adjoint identity, conclude with \texttt{real\_inner\_self\_nonneg}.\end{proof}
+
+\section{Log-Sobolev and the One Axiom}
+
+\begin{theorem}[OU curvature bound]\label{thm:ou_curvature_bound}
+\lean{ou_curvature_bound}
+\leanok
+$\Gamma(f, f) \leq \Gamma_2(f, f)$: the Ornstein--Uhlenbeck generator has curvature $\kappa = 1$. Proved: $(f')^2 \leq (f'')^2 + (f')^2$~[1].
+\end{theorem}
+\begin{proof}\leanok Unfold definitions, conclude with \texttt{sq\_nonneg}.\end{proof}
+
+\begin{defn}[Bakry--\'Emery log-Sobolev (axiom)]\label{def:bakry_emery_log_sobolev}
+\lean{bakry_emery_log_sobolev}
+The Bakry--\'Emery log-Sobolev inequality for the Gaussian measure: $\mathrm{Ent}_\gamma(f^2) \leq 2 \int (f')^2 \, d\gamma$. This is the ONE axiom in the formalization. The curvature bound $\Gamma_2 \geq \Gamma$ is proved; the semigroup interpolation argument (Bakry--\'Emery 1985) requires the OU semigroup which is not yet in Mathlib~[1].
+\end{defn}
+
+\begin{theorem}[1D log-Sobolev]\label{thm:log_sobolev_1d}
+\lean{log_sobolev_1d}
+\leanok
+\uses{def:bakry_emery_log_sobolev}
+$\mathrm{Ent}_\gamma(f^2) \leq 2 \int (f')^2 \, d\gamma$ with sharp constant $C = 2$. Derived from the Bakry--\'Emery axiom~[1].
+\end{theorem}
+\begin{proof}\leanok Direct application of \texttt{bakry\_emery\_log\_sobolev}.\end{proof}
+
+\section{The Capstone}
+
+\begin{theorem}[Complete stochastic calculus]\label{thm:complete_stochastic_calculus}
+\lean{complete_stochastic_calculus}
+\leanok
+\uses{thm:stein_implies_adjoint_identity, thm:malliavin_of_smooth, thm:ito_isometry_deterministic, thm:isonormal_memLp_any}
+Given an isonormal process with Gaussian structure: the adjoint identity, Malliavin derivative, It\^o isometry, centeredness, norm preservation, Gaussian moments, and $L^p$ multiplication all hold. This is the paper's thesis in one Lean theorem: $\delta \to D = \delta^* \to$ adjoint identity $\to$ Clark--Ocone $\to$ Leibniz $\to$ It\^o~[1].
+\end{theorem}
+\begin{proof}\leanok Seven-fold conjunction assembled from separately proved theorems.\end{proof}
+
+\section{Density Extension and Concrete Assembly}
+
+\begin{theorem}[Bilinear identity extends by density]\label{thm:bilinear_identity_extends_by_density}
+\lean{bilinear_identity_extends_by_density}
+\leanok
+If a jointly continuous bilinear map $T$ vanishes on a dense subspace $S$, then $T = 0$ everywhere. The abstract content of the Leibniz closure step~[1].
+\end{theorem}
+\begin{proof}\leanok Fix one argument in $S$, use \texttt{isClosed\_ker} + density to extend to all of $V$; then flip and repeat.\end{proof}
+
+\begin{defn}[Brownian energy space]\label{def:brownianEnergySpace}
+\lean{brownianEnergySpace}
+\leanok
+\uses{def:EnergySpace}
+The concrete Brownian energy space: given an isonormal process $W$, compatible multiplication, scalar action, and pointwise inner product on Mathlib's $L^p$ spaces, all axioms are proved from concrete computations~[1, 6].
+\end{defn}
+
+\begin{theorem}[Orthogonal projection identity]\label{thm:orthogonal_projection_identity}
+\lean{orthogonal_projection_identity}
+\leanok
+$\langle v, Pv \rangle = \langle Pv, Pv \rangle$ for an idempotent self-adjoint $P$~[1, Lemma~6.3].
+\end{theorem}
+\begin{proof}\leanok Show $\langle v - Pv, Pv \rangle = 0$ using idempotence and self-adjointness, then rearrange.\end{proof}

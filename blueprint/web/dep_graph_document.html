@@ -1,0 +1,2640 @@
+
+
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Dependency graph</title>
+  <meta name="generator" content="plasTeX" />
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="styles/theme-white.css" />
+  <link rel="stylesheet" href="styles/dep_graph.css" />
+  
+  <script type="text/x-mathjax-config">
+  
+    MathJax.Hub.Config({tex2jax: {inlineMath: [['$','$'], ['\\(','\\)']]}});
+  
+  </script>
+
+  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js">  </script>
+
+
+<link rel="stylesheet" href="styles/extra_styles.css" />
+
+</head>
+
+<body>
+<header>
+  <a class="toc" href="index.html">Home</a>
+  <h1 id="doc_title">Dependencies</h1>
+</header>
+<div class="wrapper">
+<div class="content">
+  <div id="Legend">
+    <span id="legend_title" class="title">Legend
+    <div class="btn">
+       <div class="bar"></div>
+       <div class="bar"></div>
+       <div class="bar"></div>
+    </div></span> 
+    <dl class="legend">
+      
+      <dt>Boxes</dt><dd>definitions</dd>
+      
+      <dt>Ellipses</dt><dd>theorems and lemmas</dd>
+      
+      <dt>Blue border</dt><dd>the <em>statement</em> of this result is ready to be formalized; all prerequisites are done</dd>
+      
+      <dt>Orange border</dt><dd>the <em>statement</em> of this result is not ready to be formalized; the blueprint needs more work</dd>
+      
+      <dt>Blue background</dt><dd>the <em>proof</em> of this result is ready to be formalized; all prerequisites are done</dd>
+      
+      <dt>Green border</dt><dd>the <em>statement</em> of this result is formalized</dd>
+      
+      <dt>Green background</dt><dd>the <em>proof</em> of this result is formalized</dd>
+      
+      <dt>Dark green background</dt><dd>the <em>proof</em> of this result and all its ancestors are formalized</dd>
+      
+      <dt>Dark green border</dt><dd>this is in Mathlib</dd>
+      
+    </dl>
+  </div>
+    <div id="graph"></div>
+<div id="statements">
+
+    
+    <div class="dep-modal-container" id="def:bakry_emery_log_sobolev_modal">
+      <div class="dep-modal-content">
+          <button class="dep-closebtn">
+<svg  class="icon icon-cross "><use xlink:href="symbol-defs.svg#icon-cross"></use></svg>
+</button>
+        
+  <div class="thm" id="def:bakry_emery_log_sobolev" style="display: none">
+    <div class="thm_thmheading">
+      <span class="defn_thmcaption">
+      Definition
+      </span>
+      <span class="defn_thmlabel">79</span><span class="defn_thmtitle">Bakry–Émery log-Sobolev (axiom)</span></div>
+    <div class="thm_thmcontent"><p>  The Bakry–Émery log-Sobolev inequality for the Gaussian measure: \(\mathrm{Ent}_\gamma (f^2) \leq 2 \int (f')^2 \,  d\gamma \). This is the ONE axiom in the formalization. The curvature bound \(\Gamma _2 \geq \Gamma \) is proved; the semigroup interpolation argument (Bakry–Émery 1985) requires the OU semigroup which is not yet in Mathlib&#160;[1]. </p>
+</div>
+
+    <a class="latex_link" href="sect0004.html#def:bakry_emery_log_sobolev">LaTeX</a>
+    
+    
+  <a class="lean_link lean_decl" href="/find/#doc/bakry_emery_log_sobolev">Lean</a>
+    
+    
+  
+    
+  </div>
+    
+      </div>
+    </div>
+
+
+    
+    <div class="dep-modal-container" id="def:brownianEnergySpace_modal">
+      <div class="dep-modal-content">
+          <button class="dep-closebtn">
+<svg  class="icon icon-cross "><use xlink:href="symbol-defs.svg#icon-cross"></use></svg>
+</button>
+        
+  <div class="thm" id="def:brownianEnergySpace" style="display: none">
+    <div class="thm_thmheading">
+      <span class="defn_thmcaption">
+      Definition
+      </span>
+      <span class="defn_thmlabel">83</span><span class="defn_thmtitle">Brownian energy space</span></div>
+    <div class="thm_thmcontent"><p>   The concrete Brownian energy space: given an isonormal process \(W\), compatible multiplication, scalar action, and pointwise inner product on Mathlib’s \(L^p\) spaces, all axioms are proved from concrete computations&#160;[1, 6]. </p>
+</div>
+
+    <a class="latex_link" href="sect0004.html#def:brownianEnergySpace">LaTeX</a>
+    
+    
+  <a class="lean_link lean_decl" href="/find/#doc/brownianEnergySpace">Lean</a>
+    
+    
+  
+    
+  </div>
+    
+      </div>
+    </div>
+
+
+    
+    <div class="dep-modal-container" id="def:CylindricalFunctional_modal">
+      <div class="dep-modal-content">
+          <button class="dep-closebtn">
+<svg  class="icon icon-cross "><use xlink:href="symbol-defs.svg#icon-cross"></use></svg>
+</button>
+        
+  <div class="thm" id="def:CylindricalFunctional" style="display: none">
+    <div class="thm_thmheading">
+      <span class="defn_thmcaption">
+      Definition
+      </span>
+      <span class="defn_thmlabel">43</span><span class="defn_thmtitle">Cylindrical functional</span></div>
+    <div class="thm_thmcontent"><p>   \(F = f(W(h_1), \ldots , W(h_n))\) with orthonormal \(\{ h_i\} \), smooth \(f\), and \(L^2\) partial derivatives \(\partial _i F\)&#160;[3, Definition&#160;1.2.1]. </p>
+</div>
+
+    <a class="latex_link" href="sect0003.html#def:CylindricalFunctional">LaTeX</a>
+    
+    
+  <a class="lean_link lean_decl" href="/find/#doc/CylindricalFunctional">Lean</a>
+    
+    
+  
+    
+  </div>
+    
+      </div>
+    </div>
+
+
+    
+    <div class="dep-modal-container" id="def:CylindricalStructure_modal">
+      <div class="dep-modal-content">
+          <button class="dep-closebtn">
+<svg  class="icon icon-cross "><use xlink:href="symbol-defs.svg#icon-cross"></use></svg>
+</button>
+        
+  <div class="thm" id="def:CylindricalStructure" style="display: none">
+    <div class="thm_thmheading">
+      <span class="defn_thmcaption">
+      Definition
+      </span>
+      <span class="defn_thmlabel">25</span><span class="defn_thmtitle">Cylindrical structure (bounded)</span></div>
+    <div class="thm_thmcontent"><p>   The bounded version of the cylindrical structure, with the same IBP formula and a closure axiom extending Leibniz to all of \(L^2(\Omega )\)&#160;[1, Definition&#160;5.1]. </p>
+</div>
+
+    <a class="latex_link" href="sect0002.html#def:CylindricalStructure">LaTeX</a>
+    
+    
+  <a class="lean_link lean_decl" href="/find/#doc/EnergySpace.CylindricalStructure">Lean</a>
+    
+    
+  
+    
+  </div>
+    
+      </div>
+    </div>
+
+
+    
+    <div class="dep-modal-container" id="def:EnergySpace_modal">
+      <div class="dep-modal-content">
+          <button class="dep-closebtn">
+<svg  class="icon icon-cross "><use xlink:href="symbol-defs.svg#icon-cross"></use></svg>
+</button>
+        
+  <div class="thm" id="def:EnergySpace" style="display: none">
+    <div class="thm_thmheading">
+      <span class="defn_thmcaption">
+      Definition
+      </span>
+      <span class="defn_thmlabel">13</span><span class="defn_thmtitle">Energy space (bounded)</span></div>
+    <div class="thm_thmcontent"><p>  A structure with \(L^2(\Omega )\), \(L^2(\Omega ; H)\), bounded stochastic integral \(\delta : L^2(\Omega ; H) \to _L L^2(\Omega )\), predictable projection, expectation, and algebraic operations. All downstream theorems are proved in this setting&#160;[1, Section&#160;2]. </p>
+</div>
+
+    <a class="latex_link" href="sect0001.html#def:EnergySpace">LaTeX</a>
+    
+    
+  <a class="lean_link lean_decl" href="/find/#doc/EnergySpace">Lean</a>
+    
+    
+  
+    
+  </div>
+    
+      </div>
+    </div>
+
+
+    
+    <div class="dep-modal-container" id="def:EnergySpace.D_modal">
+      <div class="dep-modal-content">
+          <button class="dep-closebtn">
+<svg  class="icon icon-cross "><use xlink:href="symbol-defs.svg#icon-cross"></use></svg>
+</button>
+        
+  <div class="thm" id="def:EnergySpace.D" style="display: none">
+    <div class="thm_thmheading">
+      <span class="defn_thmcaption">
+      Definition
+      </span>
+      <span class="defn_thmlabel">14</span><span class="defn_thmtitle">D (bounded)</span></div>
+    <div class="thm_thmcontent"><p>   \(D := \mathrm{ContinuousLinearMap.adjoint}(\delta )\). Constructed, not assumed. Everywhere-defined and continuous&#160;[1, Definition&#160;2.5]. </p>
+</div>
+
+    <a class="latex_link" href="sect0001.html#def:EnergySpace.D">LaTeX</a>
+    
+    
+  <a class="lean_link lean_decl" href="/find/#doc/EnergySpace.D">Lean</a>
+    
+    
+  
+    
+  </div>
+    
+      </div>
+    </div>
+
+
+    
+    <div class="dep-modal-container" id="def:FullIsometryCondition_modal">
+      <div class="dep-modal-content">
+          <button class="dep-closebtn">
+<svg  class="icon icon-cross "><use xlink:href="symbol-defs.svg#icon-cross"></use></svg>
+</button>
+        
+  <div class="thm" id="def:FullIsometryCondition" style="display: none">
+    <div class="thm_thmheading">
+      <span class="defn_thmcaption">
+      Definition
+      </span>
+      <span class="defn_thmlabel">21</span><span class="defn_thmtitle">Full isometry condition</span></div>
+    <div class="thm_thmcontent"><p>   \(\langle \delta u, \delta v \rangle = \langle \Pi u, \Pi v \rangle \) for all \(u, v\). Stronger than <span class="ttfamily">IsometryCondition</span>: \(\delta \) factors through \(\Pi \) isometrically&#160;[1]. </p>
+</div>
+
+    <a class="latex_link" href="sect0001.html#def:FullIsometryCondition">LaTeX</a>
+    
+    
+  <a class="lean_link lean_decl" href="/find/#doc/EnergySpace.FullIsometryCondition">Lean</a>
+    
+    
+  
+    
+  </div>
+    
+      </div>
+    </div>
+
+
+    
+    <div class="dep-modal-container" id="def:GaussianVolterra_modal">
+      <div class="dep-modal-content">
+          <button class="dep-closebtn">
+<svg  class="icon icon-cross "><use xlink:href="symbol-defs.svg#icon-cross"></use></svg>
+</button>
+        
+  <div class="thm" id="def:GaussianVolterra" style="display: none">
+    <div class="thm_thmheading">
+      <span class="defn_thmcaption">
+      Definition
+      </span>
+      <span class="defn_thmlabel">70</span><span class="defn_thmtitle">Gaussian Volterra</span></div>
+    <div class="thm_thmcontent"><p>   A Gaussian Volterra process: an energy space with Hurst parameter \(H \in (0,1)\), kernel \(k\), and a Gaussian cylindrical structure&#160;[1, Section&#160;4]. </p>
+</div>
+
+    <a class="latex_link" href="sect0004.html#def:GaussianVolterra">LaTeX</a>
+    
+    
+  <a class="lean_link lean_decl" href="/find/#doc/EnergySpace.GaussianVolterra">Lean</a>
+    
+    
+  
+    
+  </div>
+    
+      </div>
+    </div>
+
+
+    
+    <div class="dep-modal-container" id="def:intrinsic_bracket_modal">
+      <div class="dep-modal-content">
+          <button class="dep-closebtn">
+<svg  class="icon icon-cross "><use xlink:href="symbol-defs.svg#icon-cross"></use></svg>
+</button>
+        
+  <div class="thm" id="def:intrinsic_bracket" style="display: none">
+    <div class="thm_thmheading">
+      <span class="defn_thmcaption">
+      Definition
+      </span>
+      <span class="defn_thmlabel">62</span><span class="defn_thmtitle">Intrinsic bracket (bounded)</span></div>
+    <div class="thm_thmcontent"><p>   \(\langle Y \rangle := \mathrm{pip}(DY, \Pi DY)\). The quadratic variation in the bounded setting&#160;[1]. </p>
+</div>
+
+    <a class="latex_link" href="sect0004.html#def:intrinsic_bracket">LaTeX</a>
+    
+    
+  <a class="lean_link lean_decl" href="/find/#doc/intrinsic_bracket_unbounded">Lean</a>
+    
+    
+  
+    
+  </div>
+    
+      </div>
+    </div>
+
+
+    
+    <div class="dep-modal-container" id="def:intrinsic_bracket_unbounded_modal">
+      <div class="dep-modal-content">
+          <button class="dep-closebtn">
+<svg  class="icon icon-cross "><use xlink:href="symbol-defs.svg#icon-cross"></use></svg>
+</button>
+        
+  <div class="thm" id="def:intrinsic_bracket_unbounded" style="display: none">
+    <div class="thm_thmheading">
+      <span class="defn_thmcaption">
+      Definition
+      </span>
+      <span class="defn_thmlabel">37</span><span class="defn_thmtitle">Intrinsic bracket (unbounded)</span></div>
+    <div class="thm_thmcontent"><p>   \(\langle Y \rangle ^{(D,\Pi )} := \mathrm{pip}(\Pi DY, \Pi DY)\). The intrinsic quadratic variation&#160;[1, Definition&#160;6.1]. </p>
+</div>
+
+    <a class="latex_link" href="sect0002.html#def:intrinsic_bracket_unbounded">LaTeX</a>
+    
+    
+  <a class="lean_link lean_decl" href="/find/#doc/UnboundedEnergySpace.intrinsic_bracket_unbounded">Lean</a>
+    
+    
+  
+    
+  </div>
+    
+      </div>
+    </div>
+
+
+    
+    <div class="dep-modal-container" id="def:IsometryCondition_modal">
+      <div class="dep-modal-content">
+          <button class="dep-closebtn">
+<svg  class="icon icon-cross "><use xlink:href="symbol-defs.svg#icon-cross"></use></svg>
+</button>
+        
+  <div class="thm" id="def:IsometryCondition" style="display: none">
+    <div class="thm_thmheading">
+      <span class="defn_thmcaption">
+      Definition
+      </span>
+      <span class="defn_thmlabel">20</span><span class="defn_thmtitle">Isometry condition (bounded)</span></div>
+    <div class="thm_thmcontent"><p>   \(\langle \delta u, \delta v \rangle = \langle u, v \rangle \) for predictable \(u, v\)&#160;[1, Definition&#160;2.3]. </p>
+</div>
+
+    <a class="latex_link" href="sect0001.html#def:IsometryCondition">LaTeX</a>
+    
+    
+  <a class="lean_link lean_decl" href="/find/#doc/EnergySpace.IsometryCondition">Lean</a>
+    
+    
+  
+    
+  </div>
+    
+      </div>
+    </div>
+
+
+    
+    <div class="dep-modal-container" id="def:IsometryCondition_unbounded_modal">
+      <div class="dep-modal-content">
+          <button class="dep-closebtn">
+<svg  class="icon icon-cross "><use xlink:href="symbol-defs.svg#icon-cross"></use></svg>
+</button>
+        
+  <div class="thm" id="def:IsometryCondition_unbounded" style="display: none">
+    <div class="thm_thmheading">
+      <span class="defn_thmcaption">
+      Definition
+      </span>
+      <span class="defn_thmlabel">9</span><span class="defn_thmtitle">Isometry condition (unbounded)</span></div>
+    <div class="thm_thmcontent"><p>   \(\langle \delta u, \delta v \rangle = \langle u, v \rangle \) for predictable \(u, v \in \mathrm{dom}(\delta )\). This is the Itô isometry&#160;[1, Definition&#160;2.3]. </p>
+</div>
+
+    <a class="latex_link" href="sect0001.html#def:IsometryCondition_unbounded">LaTeX</a>
+    
+    
+  <a class="lean_link lean_decl" href="/find/#doc/UnboundedEnergySpace.IsometryCondition_unbounded">Lean</a>
+    
+    
+  
+    
+  </div>
+    
+      </div>
+    </div>
+
+
+    
+    <div class="dep-modal-container" id="def:IsonormalIsGaussian_modal">
+      <div class="dep-modal-content">
+          <button class="dep-closebtn">
+<svg  class="icon icon-cross "><use xlink:href="symbol-defs.svg#icon-cross"></use></svg>
+</button>
+        
+  <div class="thm" id="def:IsonormalIsGaussian" style="display: none">
+    <div class="thm_thmheading">
+      <span class="defn_thmcaption">
+      Definition
+      </span>
+      <span class="defn_thmlabel">44</span><span class="defn_thmtitle">Isonormal is Gaussian</span></div>
+    <div class="thm_thmcontent"><p>   Class asserting that each marginal \(W(h)\) has Gaussian law \(\mathcal{N}(0, \| h\| ^2)\) (grounded in Mathlib’s <span class="ttfamily">ProbabilityTheory.IsGaussian</span>), per-coordinate Stein identity, and cylindrical orthogonality&#160;[3, 4]. </p>
+</div>
+
+    <a class="latex_link" href="sect0003.html#def:IsonormalIsGaussian">LaTeX</a>
+    
+    
+  <a class="lean_link lean_decl" href="/find/#doc/IsonormalIsGaussian">Lean</a>
+    
+    
+  
+    
+  </div>
+    
+      </div>
+    </div>
+
+
+    
+    <div class="dep-modal-container" id="def:IsonormalProcess_modal">
+      <div class="dep-modal-content">
+          <button class="dep-closebtn">
+<svg  class="icon icon-cross "><use xlink:href="symbol-defs.svg#icon-cross"></use></svg>
+</button>
+        
+  <div class="thm" id="def:IsonormalProcess" style="display: none">
+    <div class="thm_thmheading">
+      <span class="defn_thmcaption">
+      Definition
+      </span>
+      <span class="defn_thmlabel">42</span><span class="defn_thmtitle">Isonormal process</span></div>
+    <div class="thm_thmcontent"><p>  \(W : H \to _L L^2(\Omega , P)\) with isometry \(\langle W(h), W(k) \rangle = \langle h, k \rangle _H\), centeredness \(\mathbb {E}[W(h)] = 0\), and Gaussian marginals&#160;[3, Definition&#160;1.1.1]. </p>
+</div>
+
+    <a class="latex_link" href="sect0003.html#def:IsonormalProcess">LaTeX</a>
+    
+    
+  <a class="lean_link lean_decl" href="/find/#doc/IsonormalProcess">Lean</a>
+    
+    
+  
+    
+  </div>
+    
+      </div>
+    </div>
+
+
+    
+    <div class="dep-modal-container" id="def:ItoProcess_modal">
+      <div class="dep-modal-content">
+          <button class="dep-closebtn">
+<svg  class="icon icon-cross "><use xlink:href="symbol-defs.svg#icon-cross"></use></svg>
+</button>
+        
+  <div class="thm" id="def:ItoProcess" style="display: none">
+    <div class="thm_thmheading">
+      <span class="defn_thmcaption">
+      Definition
+      </span>
+      <span class="defn_thmlabel">67</span><span class="defn_thmtitle">Itô process</span></div>
+    <div class="thm_thmcontent"><p>   \(Y_t = Y_0 + \int _0^t a_s \,  ds + \delta (\mathrm{integrand}_t)\) with drift \(a\) and stochastic integrand&#160;[1, Section&#160;6]. </p>
+</div>
+
+    <a class="latex_link" href="sect0004.html#def:ItoProcess">LaTeX</a>
+    
+    
+  <a class="lean_link lean_decl" href="/find/#doc/ItoProcess">Lean</a>
+    
+    
+  
+    
+  </div>
+    
+      </div>
+    </div>
+
+
+    
+    <div class="dep-modal-container" id="def:LeibnizCondition_modal">
+      <div class="dep-modal-content">
+          <button class="dep-closebtn">
+<svg  class="icon icon-cross "><use xlink:href="symbol-defs.svg#icon-cross"></use></svg>
+</button>
+        
+  <div class="thm" id="def:LeibnizCondition" style="display: none">
+    <div class="thm_thmheading">
+      <span class="defn_thmcaption">
+      Definition
+      </span>
+      <span class="defn_thmlabel">29</span><span class="defn_thmtitle">Leibniz condition (bounded)</span></div>
+    <div class="thm_thmcontent"><p>   \(D(FG) = F \cdot DG + G \cdot DF\) for all \(F, G \in L^2(\Omega )\)&#160;[1, Definition&#160;5.3]. </p>
+</div>
+
+    <a class="latex_link" href="sect0002.html#def:LeibnizCondition">LaTeX</a>
+    
+    
+  <a class="lean_link lean_decl" href="/find/#doc/EnergySpace.LeibnizCondition">Lean</a>
+    
+    
+  
+    
+  </div>
+    
+      </div>
+    </div>
+
+
+    
+    <div class="dep-modal-container" id="def:LeibnizCondition_unbounded_modal">
+      <div class="dep-modal-content">
+          <button class="dep-closebtn">
+<svg  class="icon icon-cross "><use xlink:href="symbol-defs.svg#icon-cross"></use></svg>
+</button>
+        
+  <div class="thm" id="def:LeibnizCondition_unbounded" style="display: none">
+    <div class="thm_thmheading">
+      <span class="defn_thmcaption">
+      Definition
+      </span>
+      <span class="defn_thmlabel">28</span><span class="defn_thmtitle">Leibniz condition (unbounded)</span></div>
+    <div class="thm_thmcontent"><p>   \(D(FG) = F \cdot DG + G \cdot DF\) for \(F, G \in \mathrm{dom}(D)\) with \(FG \in \mathrm{dom}(D)\)&#160;[1, Definition&#160;5.3]. </p>
+</div>
+
+    <a class="latex_link" href="sect0002.html#def:LeibnizCondition_unbounded">LaTeX</a>
+    
+    
+  <a class="lean_link lean_decl" href="/find/#doc/UnboundedEnergySpace.LeibnizCondition_unbounded">Lean</a>
+    
+    
+  
+    
+  </div>
+    
+      </div>
+    </div>
+
+
+    
+    <div class="dep-modal-container" id="def:malliavin_derivative_of_cylindrical_modal">
+      <div class="dep-modal-content">
+          <button class="dep-closebtn">
+<svg  class="icon icon-cross "><use xlink:href="symbol-defs.svg#icon-cross"></use></svg>
+</button>
+        
+  <div class="thm" id="def:malliavin_derivative_of_cylindrical" style="display: none">
+    <div class="thm_thmheading">
+      <span class="defn_thmcaption">
+      Definition
+      </span>
+      <span class="defn_thmlabel">49</span><span class="defn_thmtitle">Malliavin derivative (cylindrical)</span></div>
+    <div class="thm_thmcontent"><p>   \(DF := \sum _i (\partial _i F)(\omega ) \cdot h_i \in L^2(\Omega ; H)\). Constructed using <span class="ttfamily">L2_smul_const</span>&#160;[3, Definition&#160;1.2.1]. </p>
+</div>
+
+    <a class="latex_link" href="sect0003.html#def:malliavin_derivative_of_cylindrical">LaTeX</a>
+    
+    
+  <a class="lean_link lean_decl" href="/find/#doc/malliavin_derivative_of_cylindrical">Lean</a>
+    
+    
+  
+    
+  </div>
+    
+      </div>
+    </div>
+
+
+    
+    <div class="dep-modal-container" id="def:numberOperator_modal">
+      <div class="dep-modal-content">
+          <button class="dep-closebtn">
+<svg  class="icon icon-cross "><use xlink:href="symbol-defs.svg#icon-cross"></use></svg>
+</button>
+        
+  <div class="thm" id="def:numberOperator" style="display: none">
+    <div class="thm_thmheading">
+      <span class="defn_thmcaption">
+      Definition
+      </span>
+      <span class="defn_thmlabel">75</span><span class="defn_thmtitle">Number operator</span></div>
+    <div class="thm_thmcontent"><p>   \(N := D \circ \delta : L^2(\Omega ; H) \to L^2(\Omega ; H)\). The Ornstein–Uhlenbeck generator&#160;[3]. </p>
+</div>
+
+    <a class="latex_link" href="sect0004.html#def:numberOperator">LaTeX</a>
+    
+    
+  <a class="lean_link lean_decl" href="/find/#doc/operatorDerivative">Lean</a>
+    
+    
+  
+    
+  </div>
+    
+      </div>
+    </div>
+
+
+    
+    <div class="dep-modal-container" id="def:operatorDerivative_modal">
+      <div class="dep-modal-content">
+          <button class="dep-closebtn">
+<svg  class="icon icon-cross "><use xlink:href="symbol-defs.svg#icon-cross"></use></svg>
+</button>
+        
+  <div class="thm" id="def:operatorDerivative" style="display: none">
+    <div class="thm_thmheading">
+      <span class="defn_thmcaption">
+      Definition
+      </span>
+      <span class="defn_thmlabel">1</span><span class="defn_thmtitle">Operator derivative (unbounded)</span></div>
+    <div class="thm_thmcontent"><p>  Given a densely defined stochastic integral \(\delta : L^2(\Omega ; H) \to _{\ell } L^2(\Omega )\), the operator derivative is \(D := \delta ^\dagger \), the partially defined adjoint constructed by Mathlib&#160;[1, Definition&#160;2.5]. </p>
+</div>
+
+    <a class="latex_link" href="sect0001.html#def:operatorDerivative">LaTeX</a>
+    
+    
+  <a class="lean_link lean_decl" href="/find/#doc/operatorDerivative">Lean</a>
+    
+    
+  
+    
+  </div>
+    
+      </div>
+    </div>
+
+
+    
+    <div class="dep-modal-container" id="def:ProductRule_modal">
+      <div class="dep-modal-content">
+          <button class="dep-closebtn">
+<svg  class="icon icon-cross "><use xlink:href="symbol-defs.svg#icon-cross"></use></svg>
+</button>
+        
+  <div class="thm" id="def:ProductRule" style="display: none">
+    <div class="thm_thmheading">
+      <span class="defn_thmcaption">
+      Definition
+      </span>
+      <span class="defn_thmlabel">33</span><span class="defn_thmtitle">Product rule</span></div>
+    <div class="thm_thmcontent"><p>   \(\delta (F \cdot u) = F \cdot \delta (u) - \langle DF, u \rangle _H\) for \(F \in \mathrm{dom}(D)\)&#160;[1, Theorem&#160;5.5]. </p>
+</div>
+
+    <a class="latex_link" href="sect0002.html#def:ProductRule">LaTeX</a>
+    
+    
+  <a class="lean_link lean_decl" href="/find/#doc/EnergySpace.ProductRule">Lean</a>
+    
+    
+  
+    
+  </div>
+    
+      </div>
+    </div>
+
+
+    
+    <div class="dep-modal-container" id="def:PRP_modal">
+      <div class="dep-modal-content">
+          <button class="dep-closebtn">
+<svg  class="icon icon-cross "><use xlink:href="symbol-defs.svg#icon-cross"></use></svg>
+</button>
+        
+  <div class="thm" id="def:PRP" style="display: none">
+    <div class="thm_thmheading">
+      <span class="defn_thmcaption">
+      Definition
+      </span>
+      <span class="defn_thmlabel">19</span><span class="defn_thmtitle">PRP (bounded)</span></div>
+    <div class="thm_thmcontent"><p>   Every centered \(F \in L^2(\Omega )\) has a predictable representative: \(\exists v\), \(\Pi v = v\) and \(\delta v = F\)&#160;[1, Definition&#160;3.1]. </p>
+</div>
+
+    <a class="latex_link" href="sect0001.html#def:PRP">LaTeX</a>
+    
+    
+  <a class="lean_link lean_decl" href="/find/#doc/EnergySpace.PRP">Lean</a>
+    
+    
+  
+    
+  </div>
+    
+      </div>
+    </div>
+
+
+    
+    <div class="dep-modal-container" id="def:PRP_unbounded_modal">
+      <div class="dep-modal-content">
+          <button class="dep-closebtn">
+<svg  class="icon icon-cross "><use xlink:href="symbol-defs.svg#icon-cross"></use></svg>
+</button>
+        
+  <div class="thm" id="def:PRP_unbounded" style="display: none">
+    <div class="thm_thmheading">
+      <span class="defn_thmcaption">
+      Definition
+      </span>
+      <span class="defn_thmlabel">8</span><span class="defn_thmtitle">PRP (unbounded)</span></div>
+    <div class="thm_thmcontent"><p>   The Predictable Representation Property: every centered \(F \in L^2(\Omega )\) can be written as \(\delta (v)\) for some predictable \(v \in \mathrm{dom}(\delta )\)&#160;[1, Definition&#160;3.1]. </p>
+</div>
+
+    <a class="latex_link" href="sect0001.html#def:PRP_unbounded">LaTeX</a>
+    
+    
+  <a class="lean_link lean_decl" href="/find/#doc/UnboundedEnergySpace.PRP_unbounded">Lean</a>
+    
+    
+  
+    
+  </div>
+    
+      </div>
+    </div>
+
+
+    
+    <div class="dep-modal-container" id="def:SimpleProcess_modal">
+      <div class="dep-modal-content">
+          <button class="dep-closebtn">
+<svg  class="icon icon-cross "><use xlink:href="symbol-defs.svg#icon-cross"></use></svg>
+</button>
+        
+  <div class="thm" id="def:SimpleProcess" style="display: none">
+    <div class="thm_thmheading">
+      <span class="defn_thmcaption">
+      Definition
+      </span>
+      <span class="defn_thmlabel">59</span><span class="defn_thmtitle">Simple process</span></div>
+    <div class="thm_thmcontent"><p>  A simple process \(u(\omega ) = \sum _i f_i(\omega ) \cdot h_i\) with \(f_i \in L^2(\Omega )\) and \(h_i \in H\)&#160;[3]. </p>
+</div>
+
+    <a class="latex_link" href="sect0003.html#def:SimpleProcess">LaTeX</a>
+    
+    
+  <a class="lean_link lean_decl" href="/find/#doc/SimpleProcess">Lean</a>
+    
+    
+  
+    
+  </div>
+    
+      </div>
+    </div>
+
+
+    
+    <div class="dep-modal-container" id="def:skorokhod_simple_det_modal">
+      <div class="dep-modal-content">
+          <button class="dep-closebtn">
+<svg  class="icon icon-cross "><use xlink:href="symbol-defs.svg#icon-cross"></use></svg>
+</button>
+        
+  <div class="thm" id="def:skorokhod_simple_det" style="display: none">
+    <div class="thm_thmheading">
+      <span class="defn_thmcaption">
+      Definition
+      </span>
+      <span class="defn_thmlabel">60</span><span class="defn_thmtitle">Skorokhod integral (deterministic simple)</span></div>
+    <div class="thm_thmcontent"><p>   \(\delta (\sum _i c_i h_i) := \sum _i c_i W(h_i)\). Constructed from \(W\) linearity&#160;[3]. </p>
+</div>
+
+    <a class="latex_link" href="sect0003.html#def:skorokhod_simple_det">LaTeX</a>
+    
+    
+  <a class="lean_link lean_decl" href="/find/#doc/skorokhod_simple_det_eq_W">Lean</a>
+    
+    
+  
+    
+  </div>
+    
+      </div>
+    </div>
+
+
+    
+    <div class="dep-modal-container" id="def:SteinLemma_modal">
+      <div class="dep-modal-content">
+          <button class="dep-closebtn">
+<svg  class="icon icon-cross "><use xlink:href="symbol-defs.svg#icon-cross"></use></svg>
+</button>
+        
+  <div class="thm" id="def:SteinLemma" style="display: none">
+    <div class="thm_thmheading">
+      <span class="defn_thmcaption">
+      Definition
+      </span>
+      <span class="defn_thmlabel">47</span><span class="defn_thmtitle">Stein lemma class</span></div>
+    <div class="thm_thmcontent"><p>   Class: \(\langle F, W(h) \rangle = \sum _i \langle h_i, h \rangle \cdot \mathbb {E}[\partial _i F]\) for cylindrical \(F\) and all \(h \in H\)&#160;[3, Proposition&#160;1.3.1]. </p>
+</div>
+
+    <a class="latex_link" href="sect0003.html#def:SteinLemma">LaTeX</a>
+    
+    
+  <a class="lean_link lean_decl" href="/find/#doc/SteinLemma">Lean</a>
+    
+    
+  
+    
+  </div>
+    
+      </div>
+    </div>
+
+
+    
+    <div class="dep-modal-container" id="def:UnboundedCylindricalStructure_modal">
+      <div class="dep-modal-content">
+          <button class="dep-closebtn">
+<svg  class="icon icon-cross "><use xlink:href="symbol-defs.svg#icon-cross"></use></svg>
+</button>
+        
+  <div class="thm" id="def:UnboundedCylindricalStructure" style="display: none">
+    <div class="thm_thmheading">
+      <span class="defn_thmcaption">
+      Definition
+      </span>
+      <span class="defn_thmlabel">24</span><span class="defn_thmtitle">Cylindrical structure (unbounded)</span></div>
+    <div class="thm_thmcontent"><p>   Coordinates \(\xi _i\), representers \(\kappa _i\), coordinate derivatives \(\partial _i\), an IBP formula \(\langle F, \delta u \rangle = \sum _i \langle (\partial _i F) \cdot \kappa _i, u \rangle \) on cylindricals, and a closure axiom&#160;[1, Definition&#160;5.1]. </p>
+</div>
+
+    <a class="latex_link" href="sect0002.html#def:UnboundedCylindricalStructure">LaTeX</a>
+    
+    
+  <a class="lean_link lean_decl" href="/find/#doc/UnboundedEnergySpace.UnboundedCylindricalStructure">Lean</a>
+    
+    
+  
+    
+  </div>
+    
+      </div>
+    </div>
+
+
+    
+    <div class="dep-modal-container" id="def:UnboundedEnergySpace_modal">
+      <div class="dep-modal-content">
+          <button class="dep-closebtn">
+<svg  class="icon icon-cross "><use xlink:href="symbol-defs.svg#icon-cross"></use></svg>
+</button>
+        
+  <div class="thm" id="def:UnboundedEnergySpace" style="display: none">
+    <div class="thm_thmheading">
+      <span class="defn_thmcaption">
+      Definition
+      </span>
+      <span class="defn_thmlabel">4</span><span class="defn_thmtitle">Unbounded energy space</span></div>
+    <div class="thm_thmcontent"><p>  A structure carrying Hilbert spaces \(L^2(\Omega )\) and \(L^2(\Omega ; H)\), a densely defined stochastic integral \(\delta \), predictable projection \(\Pi \), expectation functional, algebraic operations (mul, smul, pip), and bridge axioms connecting inner products to expectations&#160;[1, Definition&#160;2.1]. </p>
+</div>
+
+    <a class="latex_link" href="sect0001.html#def:UnboundedEnergySpace">LaTeX</a>
+    
+    
+  <a class="lean_link lean_decl" href="/find/#doc/UnboundedEnergySpace">Lean</a>
+    
+    
+  
+    
+  </div>
+    
+      </div>
+    </div>
+
+
+    
+    <div class="dep-modal-container" id="def:UnboundedEnergySpace.D_modal">
+      <div class="dep-modal-content">
+          <button class="dep-closebtn">
+<svg  class="icon icon-cross "><use xlink:href="symbol-defs.svg#icon-cross"></use></svg>
+</button>
+        
+  <div class="thm" id="def:UnboundedEnergySpace.D" style="display: none">
+    <div class="thm_thmheading">
+      <span class="defn_thmcaption">
+      Definition
+      </span>
+      <span class="defn_thmlabel">5</span><span class="defn_thmtitle">Operator derivative D (unbounded)</span></div>
+    <div class="thm_thmcontent"><p>   The operator derivative \(D := \delta ^\dagger \) constructed as the unbounded adjoint within an <span class="ttfamily">UnboundedEnergySpace</span>&#160;[1, Definition&#160;2.5]. </p>
+</div>
+
+    <a class="latex_link" href="sect0001.html#def:UnboundedEnergySpace.D">LaTeX</a>
+    
+    
+  <a class="lean_link lean_decl" href="/find/#doc/UnboundedEnergySpace.D">Lean</a>
+    
+    
+  
+    
+  </div>
+    
+      </div>
+    </div>
+
+
+    
+    <div class="dep-modal-container" id="thm:adjoint_identity_modal">
+      <div class="dep-modal-content">
+          <button class="dep-closebtn">
+<svg  class="icon icon-cross "><use xlink:href="symbol-defs.svg#icon-cross"></use></svg>
+</button>
+        
+  <div class="thm" id="thm:adjoint_identity" style="display: none">
+    <div class="thm_thmheading">
+      <span class="theorem_thmcaption">
+      Theorem
+      </span>
+      <span class="theorem_thmlabel">15</span><span class="theorem_thmtitle">Adjoint identity (bounded)</span></div>
+    <div class="thm_thmcontent"><p>   \(\langle D F, u \rangle _{L^2(\Omega ; H)} = \langle F, \delta u \rangle _{L^2(\Omega )}\) for all \(F, u\)&#160;[1, Proposition&#160;2.7(a)]. </p>
+</div>
+
+    <a class="latex_link" href="sect0001.html#thm:adjoint_identity">LaTeX</a>
+    
+    
+  <a class="lean_link lean_decl" href="/find/#doc/EnergySpace.adjoint_identity">Lean</a>
+    
+    
+  
+    
+  </div>
+    
+      </div>
+    </div>
+
+
+    
+    <div class="dep-modal-container" id="thm:adjoint_identity_simple_modal">
+      <div class="dep-modal-content">
+          <button class="dep-closebtn">
+<svg  class="icon icon-cross "><use xlink:href="symbol-defs.svg#icon-cross"></use></svg>
+</button>
+        
+  <div class="thm" id="thm:adjoint_identity_simple" style="display: none">
+    <div class="thm_thmheading">
+      <span class="theorem_thmcaption">
+      Theorem
+      </span>
+      <span class="theorem_thmlabel">61</span><span class="theorem_thmtitle">Adjoint identity (simple)</span></div>
+    <div class="thm_thmcontent"><p>   \(\langle DF, \sum _i c_i h_i \rangle = \langle F, \sum _i c_i W(h_i) \rangle \) for cylindrical \(F\) and deterministic simple \(u\). Extends the constant-\(h\) adjoint identity by linearity&#160;[1, 3]. </p>
+</div>
+
+    <a class="latex_link" href="sect0003.html#thm:adjoint_identity_simple">LaTeX</a>
+    
+    
+  <a class="lean_link lean_decl" href="/find/#doc/adjoint_identity_simple">Lean</a>
+    
+    
+  
+    
+  </div>
+    
+      </div>
+    </div>
+
+
+    
+    <div class="dep-modal-container" id="thm:bilinear_identity_extends_by_density_modal">
+      <div class="dep-modal-content">
+          <button class="dep-closebtn">
+<svg  class="icon icon-cross "><use xlink:href="symbol-defs.svg#icon-cross"></use></svg>
+</button>
+        
+  <div class="thm" id="thm:bilinear_identity_extends_by_density" style="display: none">
+    <div class="thm_thmheading">
+      <span class="theorem_thmcaption">
+      Theorem
+      </span>
+      <span class="theorem_thmlabel">82</span><span class="theorem_thmtitle">Bilinear identity extends by density</span></div>
+    <div class="thm_thmcontent"><p>  If a jointly continuous bilinear map \(T\) vanishes on a dense subspace \(S\), then \(T = 0\) everywhere. The abstract content of the Leibniz closure step&#160;[1]. </p>
+</div>
+
+    <a class="latex_link" href="sect0004.html#thm:bilinear_identity_extends_by_density">LaTeX</a>
+    
+    
+  <a class="lean_link lean_decl" href="/find/#doc/bilinear_identity_extends_by_density">Lean</a>
+    
+    
+  
+    
+  </div>
+    
+      </div>
+    </div>
+
+
+    
+    <div class="dep-modal-container" id="thm:bounded_unbounded_adjoint_agree_modal">
+      <div class="dep-modal-content">
+          <button class="dep-closebtn">
+<svg  class="icon icon-cross "><use xlink:href="symbol-defs.svg#icon-cross"></use></svg>
+</button>
+        
+  <div class="thm" id="thm:bounded_unbounded_adjoint_agree" style="display: none">
+    <div class="thm_thmheading">
+      <span class="theorem_thmcaption">
+      Theorem
+      </span>
+      <span class="theorem_thmlabel">22</span><span class="theorem_thmtitle">Bridge theorem</span></div>
+    <div class="thm_thmcontent"><p>  When \(\delta \) is bounded and restricted to a dense submodule, the <span class="ttfamily">LinearPMap</span> adjoint equals the <span class="ttfamily">ContinuousLinearMap</span> adjoint. From Mathlib’s <span class="ttfamily">toPMap_adjoint_eq_adjoint_toPMap_of_dense</span>. </p>
+</div>
+
+    <a class="latex_link" href="sect0001.html#thm:bounded_unbounded_adjoint_agree">LaTeX</a>
+    
+    
+  <a class="lean_link lean_decl" href="/find/#doc/bounded_unbounded_adjoint_agree">Lean</a>
+    
+    
+  
+    
+  </div>
+    
+      </div>
+    </div>
+
+
+    
+    <div class="dep-modal-container" id="thm:chain_rule_pow_modal">
+      <div class="dep-modal-content">
+          <button class="dep-closebtn">
+<svg  class="icon icon-cross "><use xlink:href="symbol-defs.svg#icon-cross"></use></svg>
+</button>
+        
+  <div class="thm" id="thm:chain_rule_pow" style="display: none">
+    <div class="thm_thmheading">
+      <span class="theorem_thmcaption">
+      Theorem
+      </span>
+      <span class="theorem_thmlabel">36</span><span class="theorem_thmtitle">Chain rule for powers</span></div>
+    <div class="thm_thmcontent"><p>   \(D(F^n) = n F^{n-1} \cdot DF\) for \(n \geq 1\), by induction on Leibniz&#160;[1]. </p>
+</div>
+
+    <a class="latex_link" href="sect0002.html#thm:chain_rule_pow">LaTeX</a>
+    
+    
+  <a class="lean_link lean_decl" href="/find/#doc/EnergySpace.chain_rule_pow">Lean</a>
+    
+    
+  
+    
+  </div>
+    
+      </div>
+    </div>
+
+
+    
+    <div class="dep-modal-container" id="thm:chain_rule_sq_modal">
+      <div class="dep-modal-content">
+          <button class="dep-closebtn">
+<svg  class="icon icon-cross "><use xlink:href="symbol-defs.svg#icon-cross"></use></svg>
+</button>
+        
+  <div class="thm" id="thm:chain_rule_sq" style="display: none">
+    <div class="thm_thmheading">
+      <span class="theorem_thmcaption">
+      Theorem
+      </span>
+      <span class="theorem_thmlabel">35</span><span class="theorem_thmtitle">Chain rule for squares</span></div>
+    <div class="thm_thmcontent"><p>   \(D(F^2) = 2F \cdot DF\), derived from Leibniz with \(G = F\)&#160;[1]. </p>
+</div>
+
+    <a class="latex_link" href="sect0002.html#thm:chain_rule_sq">LaTeX</a>
+    
+    
+  <a class="lean_link lean_decl" href="/find/#doc/EnergySpace.chain_rule_sq">Lean</a>
+    
+    
+  
+    
+  </div>
+    
+      </div>
+    </div>
+
+
+    
+    <div class="dep-modal-container" id="thm:clark_ocone_unbounded_modal">
+      <div class="dep-modal-content">
+          <button class="dep-closebtn">
+<svg  class="icon icon-cross "><use xlink:href="symbol-defs.svg#icon-cross"></use></svg>
+</button>
+        
+  <div class="thm" id="thm:clark_ocone_unbounded" style="display: none">
+    <div class="thm_thmheading">
+      <span class="theorem_thmcaption">
+      Theorem
+      </span>
+      <span class="theorem_thmlabel">10</span><span class="theorem_thmtitle">Clark–Ocone (unbounded)</span></div>
+    <div class="thm_thmcontent"><p>   For \(F \in \mathrm{dom}(D)\) with \(\Pi (DF) \in \mathrm{dom}(\delta )\): \(F = \mathbb {E}[F] + \delta (\Pi D F)\). The proof uses PRP to obtain a representing element \(v\), then isometry + adjointness to identify \(\Pi (DF) = v\)&#160;[1, Theorem&#160;3.2]. </p>
+</div>
+
+    <a class="latex_link" href="sect0001.html#thm:clark_ocone_unbounded">LaTeX</a>
+    
+    
+  <a class="lean_link lean_decl" href="/find/#doc/clark_ocone_unbounded">Lean</a>
+    
+    
+  
+    
+  </div>
+    
+      </div>
+    </div>
+
+
+    
+    <div class="dep-modal-container" id="thm:complete_stochastic_calculus_modal">
+      <div class="dep-modal-content">
+          <button class="dep-closebtn">
+<svg  class="icon icon-cross "><use xlink:href="symbol-defs.svg#icon-cross"></use></svg>
+</button>
+        
+  <div class="thm" id="thm:complete_stochastic_calculus" style="display: none">
+    <div class="thm_thmheading">
+      <span class="theorem_thmcaption">
+      Theorem
+      </span>
+      <span class="theorem_thmlabel">81</span><span class="theorem_thmtitle">Complete stochastic calculus</span></div>
+    <div class="thm_thmcontent"><p>   Given an isonormal process with Gaussian structure: the adjoint identity, Malliavin derivative, Itô isometry, centeredness, norm preservation, Gaussian moments, and \(L^p\) multiplication all hold. This is the paper’s thesis in one Lean theorem: \(\delta \to D = \delta ^* \to \) adjoint identity \(\to \) Clark–Ocone \(\to \) Leibniz \(\to \) Itô&#160;[1]. </p>
+</div>
+
+    <a class="latex_link" href="sect0004.html#thm:complete_stochastic_calculus">LaTeX</a>
+    
+    
+  <a class="lean_link lean_decl" href="/find/#doc/complete_stochastic_calculus">Lean</a>
+    
+    
+  
+    
+  </div>
+    
+      </div>
+    </div>
+
+
+    
+    <div class="dep-modal-container" id="thm:cylindrical_chain_rule_modal">
+      <div class="dep-modal-content">
+          <button class="dep-closebtn">
+<svg  class="icon icon-cross "><use xlink:href="symbol-defs.svg#icon-cross"></use></svg>
+</button>
+        
+  <div class="thm" id="thm:cylindrical_chain_rule" style="display: none">
+    <div class="thm_thmheading">
+      <span class="theorem_thmcaption">
+      Theorem
+      </span>
+      <span class="theorem_thmlabel">52</span><span class="theorem_thmtitle">Cylindrical chain rule</span></div>
+    <div class="thm_thmcontent"><p>   \(D(\varphi (F)) = \sum _i (\varphi '(F) \cdot \partial _i F) \cdot h_i\) for cylindrical \(F\) and smooth \(\varphi \). The chain rule for compositions of cylindricals&#160;[3]. </p>
+</div>
+
+    <a class="latex_link" href="sect0003.html#thm:cylindrical_chain_rule">LaTeX</a>
+    
+    
+  <a class="lean_link lean_decl" href="/find/#doc/cylindrical_chain_rule">Lean</a>
+    
+    
+  
+    
+  </div>
+    
+      </div>
+    </div>
+
+
+    
+    <div class="dep-modal-container" id="thm:cylindrical_implies_leibniz_modal">
+      <div class="dep-modal-content">
+          <button class="dep-closebtn">
+<svg  class="icon icon-cross "><use xlink:href="symbol-defs.svg#icon-cross"></use></svg>
+</button>
+        
+  <div class="thm" id="thm:cylindrical_implies_leibniz" style="display: none">
+    <div class="thm_thmheading">
+      <span class="theorem_thmcaption">
+      Theorem
+      </span>
+      <span class="theorem_thmlabel">32</span><span class="theorem_thmtitle">Cylindrical implies Leibniz (bounded)</span></div>
+    <div class="thm_thmcontent"><p>   The bounded version of Theorem&#160;5.4&#160;[1]. </p>
+</div>
+
+    <a class="latex_link" href="sect0002.html#thm:cylindrical_implies_leibniz">LaTeX</a>
+    
+    
+  <a class="lean_link lean_decl" href="/find/#doc/cylindrical_implies_leibniz">Lean</a>
+    
+    
+  
+    
+  </div>
+    
+      </div>
+    </div>
+
+
+    
+    <div class="dep-modal-container" id="thm:cylindrical_implies_leibniz_unbounded_modal">
+      <div class="dep-modal-content">
+          <button class="dep-closebtn">
+<svg  class="icon icon-cross "><use xlink:href="symbol-defs.svg#icon-cross"></use></svg>
+</button>
+        
+  <div class="thm" id="thm:cylindrical_implies_leibniz_unbounded" style="display: none">
+    <div class="thm_thmheading">
+      <span class="theorem_thmcaption">
+      Theorem
+      </span>
+      <span class="theorem_thmlabel">31</span><span class="theorem_thmtitle">Cylindrical implies Leibniz (unbounded)</span></div>
+    <div class="thm_thmcontent"><p>   Cylindrical structure implies full Leibniz. Step&#160;1 (algebraic Leibniz on cylindricals) is proved; Step&#160;2 (closure to \(\mathbb {D}^{1,4}\)) uses the closure axiom&#160;[1, Theorem&#160;5.4]. </p>
+</div>
+
+    <a class="latex_link" href="sect0002.html#thm:cylindrical_implies_leibniz_unbounded">LaTeX</a>
+    
+    
+  <a class="lean_link lean_decl" href="/find/#doc/cylindrical_implies_leibniz_unbounded">Lean</a>
+    
+    
+  
+    
+  </div>
+    
+      </div>
+    </div>
+
+
+    
+    <div class="dep-modal-container" id="thm:cylindrical_leibniz_unbounded_modal">
+      <div class="dep-modal-content">
+          <button class="dep-closebtn">
+<svg  class="icon icon-cross "><use xlink:href="symbol-defs.svg#icon-cross"></use></svg>
+</button>
+        
+  <div class="thm" id="thm:cylindrical_leibniz_unbounded" style="display: none">
+    <div class="thm_thmheading">
+      <span class="theorem_thmcaption">
+      Theorem
+      </span>
+      <span class="theorem_thmlabel">30</span><span class="theorem_thmtitle">Cylindrical Leibniz (unbounded)</span></div>
+    <div class="thm_thmcontent"><p>   Leibniz holds on cylindrical \(F, G\). Derived from IBP representation + ordinary product rule for coordinate derivatives&#160;[1, proof of Theorem&#160;5.4, step (b)]. </p>
+</div>
+
+    <a class="latex_link" href="sect0002.html#thm:cylindrical_leibniz_unbounded">LaTeX</a>
+    
+    
+  <a class="lean_link lean_decl" href="/find/#doc/cylindrical_leibniz_unbounded">Lean</a>
+    
+    
+  
+    
+  </div>
+    
+      </div>
+    </div>
+
+
+    
+    <div class="dep-modal-container" id="thm:D_const_modal">
+      <div class="dep-modal-content">
+          <button class="dep-closebtn">
+<svg  class="icon icon-cross "><use xlink:href="symbol-defs.svg#icon-cross"></use></svg>
+</button>
+        
+  <div class="thm" id="thm:D_const" style="display: none">
+    <div class="thm_thmheading">
+      <span class="theorem_thmcaption">
+      Theorem
+      </span>
+      <span class="theorem_thmlabel">17</span><span class="theorem_thmtitle">D annihilates constants</span></div>
+    <div class="thm_thmcontent"><p>   \(D(\mathrm{const}(c)) = 0\) for all \(c \in \mathbb {R}\)&#160;[1, Proposition&#160;2.7(c)]. </p>
+</div>
+
+    <a class="latex_link" href="sect0001.html#thm:D_const">LaTeX</a>
+    
+    
+  <a class="lean_link lean_decl" href="/find/#doc/EnergySpace.D_const">Lean</a>
+    
+    
+  
+    
+  </div>
+    
+      </div>
+    </div>
+
+
+    
+    <div class="dep-modal-container" id="thm:D_linear_modal">
+      <div class="dep-modal-content">
+          <button class="dep-closebtn">
+<svg  class="icon icon-cross "><use xlink:href="symbol-defs.svg#icon-cross"></use></svg>
+</button>
+        
+  <div class="thm" id="thm:D_linear" style="display: none">
+    <div class="thm_thmheading">
+      <span class="theorem_thmcaption">
+      Theorem
+      </span>
+      <span class="theorem_thmlabel">16</span><span class="theorem_thmtitle">D is linear</span></div>
+    <div class="thm_thmcontent"><p>   \(D(\alpha F + \beta G) = \alpha \,  DF + \beta \,  DG\)&#160;[1, Proposition&#160;2.7(a)]. </p>
+</div>
+
+    <a class="latex_link" href="sect0001.html#thm:D_linear">LaTeX</a>
+    
+    
+  <a class="lean_link lean_decl" href="/find/#doc/EnergySpace.D_linear">Lean</a>
+    
+    
+  
+    
+  </div>
+    
+      </div>
+    </div>
+
+
+    
+    <div class="dep-modal-container" id="thm:D_unique_modal">
+      <div class="dep-modal-content">
+          <button class="dep-closebtn">
+<svg  class="icon icon-cross "><use xlink:href="symbol-defs.svg#icon-cross"></use></svg>
+</button>
+        
+  <div class="thm" id="thm:D_unique" style="display: none">
+    <div class="thm_thmheading">
+      <span class="theorem_thmcaption">
+      Theorem
+      </span>
+      <span class="theorem_thmlabel">18</span><span class="theorem_thmtitle">Uniqueness of D</span></div>
+    <div class="thm_thmcontent"><p>   If \(\langle g_1, u \rangle = \langle F, \delta u \rangle = \langle g_2, u \rangle \) for all \(u\), then \(g_1 = g_2\)&#160;[1, Proposition&#160;2.7(d)]. </p>
+</div>
+
+    <a class="latex_link" href="sect0001.html#thm:D_unique">LaTeX</a>
+    
+    
+  <a class="lean_link lean_decl" href="/find/#doc/EnergySpace.D_unique">Lean</a>
+    
+    
+  
+    
+  </div>
+    
+      </div>
+    </div>
+
+
+    
+    <div class="dep-modal-container" id="thm:gaussian_has_all_moments_modal">
+      <div class="dep-modal-content">
+          <button class="dep-closebtn">
+<svg  class="icon icon-cross "><use xlink:href="symbol-defs.svg#icon-cross"></use></svg>
+</button>
+        
+  <div class="thm" id="thm:gaussian_has_all_moments" style="display: none">
+    <div class="thm_thmheading">
+      <span class="theorem_thmcaption">
+      Theorem
+      </span>
+      <span class="theorem_thmlabel">56</span><span class="theorem_thmtitle">Gaussian has all moments</span></div>
+    <div class="thm_thmcontent"><p>  If \(\mu \) is Gaussian (Mathlib’s <span class="ttfamily">IsGaussian</span>), then \(\mathrm{id} \in L^p(\mu )\) for all finite \(p\). This is Fernique’s theorem from Mathlib&#160;[3, 6]. </p>
+</div>
+
+    <a class="latex_link" href="sect0003.html#thm:gaussian_has_all_moments">LaTeX</a>
+    
+    
+  <a class="lean_link lean_decl" href="/find/#doc/gaussian_has_all_moments">Lean</a>
+    
+    
+  
+    
+  </div>
+    
+      </div>
+    </div>
+
+
+    
+    <div class="dep-modal-container" id="thm:gaussianPDFReal_deriv'_modal">
+      <div class="dep-modal-content">
+          <button class="dep-closebtn">
+<svg  class="icon icon-cross "><use xlink:href="symbol-defs.svg#icon-cross"></use></svg>
+</button>
+        
+  <div class="thm" id="thm:gaussianPDFReal_deriv'" style="display: none">
+    <div class="thm_thmheading">
+      <span class="theorem_thmcaption">
+      Theorem
+      </span>
+      <span class="theorem_thmlabel">45</span><span class="theorem_thmtitle">Gaussian PDF derivative</span></div>
+    <div class="thm_thmcontent"><p>  \(\varphi '(x) = -x \cdot \varphi (x)\) where \(\varphi \) is the standard Gaussian density. The key identity underlying all Gaussian IBP&#160;[3]. </p>
+</div>
+
+    <a class="latex_link" href="sect0003.html#thm:gaussianPDFReal_deriv'">LaTeX</a>
+    
+    
+  <a class="lean_link lean_decl" href="/find/#doc/gaussianPDFReal_deriv'">Lean</a>
+    
+    
+  
+    
+  </div>
+    
+      </div>
+    </div>
+
+
+    
+    <div class="dep-modal-container" id="thm:gkw_orthogonality_unbounded_modal">
+      <div class="dep-modal-content">
+          <button class="dep-closebtn">
+<svg  class="icon icon-cross "><use xlink:href="symbol-defs.svg#icon-cross"></use></svg>
+</button>
+        
+  <div class="thm" id="thm:gkw_orthogonality_unbounded" style="display: none">
+    <div class="thm_thmheading">
+      <span class="theorem_thmcaption">
+      Theorem
+      </span>
+      <span class="theorem_thmlabel">11</span><span class="theorem_thmtitle">GKW orthogonality (unbounded)</span></div>
+    <div class="thm_thmcontent"><p>   For predictable \(u \in \mathrm{dom}(\delta )\): \(\langle F - \mathbb {E}[F] - \delta (\Pi DF), \delta u \rangle = 0\). The GKW residual is orthogonal to the stable subspace&#160;[1, Theorem&#160;3.4]. </p>
+</div>
+
+    <a class="latex_link" href="sect0001.html#thm:gkw_orthogonality_unbounded">LaTeX</a>
+    
+    
+  <a class="lean_link lean_decl" href="/find/#doc/gkw_orthogonality_unbounded">Lean</a>
+    
+    
+  
+    
+  </div>
+    
+      </div>
+    </div>
+
+
+    
+    <div class="dep-modal-container" id="thm:gubinelli_base_invariance_modal">
+      <div class="dep-modal-content">
+          <button class="dep-closebtn">
+<svg  class="icon icon-cross "><use xlink:href="symbol-defs.svg#icon-cross"></use></svg>
+</button>
+        
+  <div class="thm" id="thm:gubinelli_base_invariance" style="display: none">
+    <div class="thm_thmheading">
+      <span class="theorem_thmcaption">
+      Theorem
+      </span>
+      <span class="theorem_thmlabel">41</span><span class="theorem_thmtitle">Gubinelli base-invariance</span></div>
+    <div class="thm_thmcontent"><p>  The pip-ratio \(\mathrm{pip}(DF, u) / \mathrm{pip}(DY, u)\) is independent of the driving process. Cross-multiplication form proved from transfer + pip_smul + mul algebra&#160;[1, Theorem&#160;F]. </p>
+</div>
+
+    <a class="latex_link" href="sect0002.html#thm:gubinelli_base_invariance">LaTeX</a>
+    
+    
+  <a class="lean_link lean_decl" href="/find/#doc/gubinelli_base_invariance">Lean</a>
+    
+    
+  
+    
+  </div>
+    
+      </div>
+    </div>
+
+
+    
+    <div class="dep-modal-container" id="thm:ibp_rep_modal">
+      <div class="dep-modal-content">
+          <button class="dep-closebtn">
+<svg  class="icon icon-cross "><use xlink:href="symbol-defs.svg#icon-cross"></use></svg>
+</button>
+        
+  <div class="thm" id="thm:ibp_rep" style="display: none">
+    <div class="thm_thmheading">
+      <span class="theorem_thmcaption">
+      Theorem
+      </span>
+      <span class="theorem_thmlabel">27</span><span class="theorem_thmtitle">IBP representation (bounded)</span></div>
+    <div class="thm_thmcontent"><p>   For cylindrical \(F\): \(DF = \sum _i (\partial _i F) \cdot \kappa _i\). The bounded version&#160;[1, Theorem&#160;5.2]. </p>
+</div>
+
+    <a class="latex_link" href="sect0002.html#thm:ibp_rep">LaTeX</a>
+    
+    
+  <a class="lean_link lean_decl" href="/find/#doc/EnergySpace.ibp_rep">Lean</a>
+    
+    
+  
+    
+  </div>
+    
+      </div>
+    </div>
+
+
+    
+    <div class="dep-modal-container" id="thm:ibp_rep_unbounded_modal">
+      <div class="dep-modal-content">
+          <button class="dep-closebtn">
+<svg  class="icon icon-cross "><use xlink:href="symbol-defs.svg#icon-cross"></use></svg>
+</button>
+        
+  <div class="thm" id="thm:ibp_rep_unbounded" style="display: none">
+    <div class="thm_thmheading">
+      <span class="theorem_thmcaption">
+      Theorem
+      </span>
+      <span class="theorem_thmlabel">26</span><span class="theorem_thmtitle">IBP representation (unbounded)</span></div>
+    <div class="thm_thmcontent"><p>   For cylindrical \(F\): \(DF = \sum _i (\partial _i F) \cdot \kappa _i\). Derived from the IBP formula + adjoint identity + nondegeneracy&#160;[1, Theorem&#160;5.2]. </p>
+</div>
+
+    <a class="latex_link" href="sect0002.html#thm:ibp_rep_unbounded">LaTeX</a>
+    
+    
+  <a class="lean_link lean_decl" href="/find/#doc/UnboundedEnergySpace.ibp_rep_unbounded">Lean</a>
+    
+    
+  
+    
+  </div>
+    
+      </div>
+    </div>
+
+
+    
+    <div class="dep-modal-container" id="thm:isonormal_memLp_any_modal">
+      <div class="dep-modal-content">
+          <button class="dep-closebtn">
+<svg  class="icon icon-cross "><use xlink:href="symbol-defs.svg#icon-cross"></use></svg>
+</button>
+        
+  <div class="thm" id="thm:isonormal_memLp_any" style="display: none">
+    <div class="thm_thmheading">
+      <span class="theorem_thmcaption">
+      Theorem
+      </span>
+      <span class="theorem_thmlabel">57</span><span class="theorem_thmtitle">Isonormal memLp any</span></div>
+    <div class="thm_thmcontent"><p>   \(W(h) \in L^p\) for any finite \(p\). For \(p \leq 2\): monotonicity. For \(p {\gt} 2\): Fernique’s theorem via the Gaussian marginal&#160;[3, 6]. </p>
+</div>
+
+    <a class="latex_link" href="sect0003.html#thm:isonormal_memLp_any">LaTeX</a>
+    
+    
+  <a class="lean_link lean_decl" href="/find/#doc/isonormal_memLp_any">Lean</a>
+    
+    
+  
+    
+  </div>
+    
+      </div>
+    </div>
+
+
+    
+    <div class="dep-modal-container" id="thm:ito_adjoint_level1_modal">
+      <div class="dep-modal-content">
+          <button class="dep-closebtn">
+<svg  class="icon icon-cross "><use xlink:href="symbol-defs.svg#icon-cross"></use></svg>
+</button>
+        
+  <div class="thm" id="thm:ito_adjoint_level1" style="display: none">
+    <div class="thm_thmheading">
+      <span class="theorem_thmcaption">
+      Theorem
+      </span>
+      <span class="theorem_thmlabel">53</span><span class="theorem_thmtitle">Itô adjoint level 1</span></div>
+    <div class="thm_thmcontent"><p>   \(\mathbb {E}[\varphi (W(h)) \cdot W(k)] = \langle h, k \rangle _H \cdot \mathbb {E}[\varphi '(W(h))]\). The covariance form of the Itô formula&#160;[1, Remark&#160;3.6]. </p>
+</div>
+
+    <a class="latex_link" href="sect0003.html#thm:ito_adjoint_level1">LaTeX</a>
+    
+    
+  <a class="lean_link lean_decl" href="/find/#doc/ito_adjoint_level1">Lean</a>
+    
+    
+  
+    
+  </div>
+    
+      </div>
+    </div>
+
+
+    
+    <div class="dep-modal-container" id="thm:ito_adjoint_level2_modal">
+      <div class="dep-modal-content">
+          <button class="dep-closebtn">
+<svg  class="icon icon-cross "><use xlink:href="symbol-defs.svg#icon-cross"></use></svg>
+</button>
+        
+  <div class="thm" id="thm:ito_adjoint_level2" style="display: none">
+    <div class="thm_thmheading">
+      <span class="theorem_thmcaption">
+      Theorem
+      </span>
+      <span class="theorem_thmlabel">54</span><span class="theorem_thmtitle">Itô adjoint level 2</span></div>
+    <div class="thm_thmcontent"><p>   \(\mathbb {E}[\varphi '(W(h)) \cdot W(h)] = \| h\| ^2 \cdot \mathbb {E}[\varphi ''(W(h))]\). Apply level&#160;1 to \(\varphi '\) with \(k = h\)&#160;[1]. </p>
+</div>
+
+    <a class="latex_link" href="sect0003.html#thm:ito_adjoint_level2">LaTeX</a>
+    
+    
+  <a class="lean_link lean_decl" href="/find/#doc/ito_adjoint_level2">Lean</a>
+    
+    
+  
+    
+  </div>
+    
+      </div>
+    </div>
+
+
+    
+    <div class="dep-modal-container" id="thm:ito_correction_concrete_modal">
+      <div class="dep-modal-content">
+          <button class="dep-closebtn">
+<svg  class="icon icon-cross "><use xlink:href="symbol-defs.svg#icon-cross"></use></svg>
+</button>
+        
+  <div class="thm" id="thm:ito_correction_concrete" style="display: none">
+    <div class="thm_thmheading">
+      <span class="theorem_thmcaption">
+      Theorem
+      </span>
+      <span class="theorem_thmlabel">55</span><span class="theorem_thmtitle">Itô correction concrete</span></div>
+    <div class="thm_thmcontent"><p>   For \(\| h\|  = 1\): \(\mathbb {E}[\varphi '(W(h)) \cdot W(h)] = \mathbb {E}[\varphi ''(W(h))]\). The \(\frac{1}{2}\varphi ''\) correction for unit-norm Gaussians&#160;[1]. </p>
+</div>
+
+    <a class="latex_link" href="sect0003.html#thm:ito_correction_concrete">LaTeX</a>
+    
+    
+  <a class="lean_link lean_decl" href="/find/#doc/ito_correction_concrete">Lean</a>
+    
+    
+  
+    
+  </div>
+    
+      </div>
+    </div>
+
+
+    
+    <div class="dep-modal-container" id="thm:ito_formula_bounded_modal">
+      <div class="dep-modal-content">
+          <button class="dep-closebtn">
+<svg  class="icon icon-cross "><use xlink:href="symbol-defs.svg#icon-cross"></use></svg>
+</button>
+        
+  <div class="thm" id="thm:ito_formula_bounded" style="display: none">
+    <div class="thm_thmheading">
+      <span class="theorem_thmcaption">
+      Theorem
+      </span>
+      <span class="theorem_thmlabel">63</span><span class="theorem_thmtitle">Itô formula (bounded)</span></div>
+    <div class="thm_thmcontent"><p>   \(\delta (\varphi '(Y) \cdot \Pi DY) = \varphi '(Y) \cdot \delta (\Pi DY) - \varphi ''(Y) \cdot \langle Y \rangle \). Proved from product rule + chain rule + pip algebra&#160;[1, Theorem&#160;C]. </p>
+</div>
+
+    <a class="latex_link" href="sect0004.html#thm:ito_formula_bounded">LaTeX</a>
+    
+    
+  <a class="lean_link lean_decl" href="/find/#doc/ito_formula_bounded">Lean</a>
+    
+    
+  
+    
+  </div>
+    
+      </div>
+    </div>
+
+
+    
+    <div class="dep-modal-container" id="thm:ito_formula_integrated_modal">
+      <div class="dep-modal-content">
+          <button class="dep-closebtn">
+<svg  class="icon icon-cross "><use xlink:href="symbol-defs.svg#icon-cross"></use></svg>
+</button>
+        
+  <div class="thm" id="thm:ito_formula_integrated" style="display: none">
+    <div class="thm_thmheading">
+      <span class="theorem_thmcaption">
+      Theorem
+      </span>
+      <span class="theorem_thmlabel">69</span><span class="theorem_thmtitle">Itô formula (integrated)</span></div>
+    <div class="thm_thmcontent"><p>   \(\delta (\int \varphi '(Y_s) \Pi DY_s \,  d\mu ) = \int \varphi '(Y_s) \delta (\Pi DY_s) \,  d\mu - \int \mathrm{correction} \,  d\mu \). Combines pointwise Itô with Fubini&#160;[1]. </p>
+</div>
+
+    <a class="latex_link" href="sect0004.html#thm:ito_formula_integrated">LaTeX</a>
+    
+    
+  <a class="lean_link lean_decl" href="/find/#doc/ito_formula_integrated">Lean</a>
+    
+    
+  
+    
+  </div>
+    
+      </div>
+    </div>
+
+
+    
+    <div class="dep-modal-container" id="thm:ito_formula_time_indexed_modal">
+      <div class="dep-modal-content">
+          <button class="dep-closebtn">
+<svg  class="icon icon-cross "><use xlink:href="symbol-defs.svg#icon-cross"></use></svg>
+</button>
+        
+  <div class="thm" id="thm:ito_formula_time_indexed" style="display: none">
+    <div class="thm_thmheading">
+      <span class="theorem_thmcaption">
+      Theorem
+      </span>
+      <span class="theorem_thmlabel">68</span><span class="theorem_thmtitle">Itô formula (time-indexed)</span></div>
+    <div class="thm_thmcontent"><p>   For each \(t\), the Itô decomposition holds pointwise in time. Applies <span class="ttfamily">ito_formula_bounded</span> at each \(t\)&#160;[1, Theorem&#160;C]. </p>
+</div>
+
+    <a class="latex_link" href="sect0004.html#thm:ito_formula_time_indexed">LaTeX</a>
+    
+    
+  <a class="lean_link lean_decl" href="/find/#doc/ito_formula_time_indexed">Lean</a>
+    
+    
+  
+    
+  </div>
+    
+      </div>
+    </div>
+
+
+    
+    <div class="dep-modal-container" id="thm:ito_formula_with_clark_ocone_modal">
+      <div class="dep-modal-content">
+          <button class="dep-closebtn">
+<svg  class="icon icon-cross "><use xlink:href="symbol-defs.svg#icon-cross"></use></svg>
+</button>
+        
+  <div class="thm" id="thm:ito_formula_with_clark_ocone" style="display: none">
+    <div class="thm_thmheading">
+      <span class="theorem_thmcaption">
+      Theorem
+      </span>
+      <span class="theorem_thmlabel">64</span><span class="theorem_thmtitle">Itô with Clark–Ocone</span></div>
+    <div class="thm_thmcontent"><p>   \(\varphi (Y) = \mathbb {E}[\varphi (Y)] + \varphi '(Y) \cdot \delta (\Pi DY) - \varphi ''(Y) \cdot \langle Y \rangle \). Combines Clark–Ocone with the Itô decomposition&#160;[1]. </p>
+</div>
+
+    <a class="latex_link" href="sect0004.html#thm:ito_formula_with_clark_ocone">LaTeX</a>
+    
+    
+  <a class="lean_link lean_decl" href="/find/#doc/ito_formula_with_clark_ocone">Lean</a>
+    
+    
+  
+    
+  </div>
+    
+      </div>
+    </div>
+
+
+    
+    <div class="dep-modal-container" id="thm:ito_isometry_deterministic_modal">
+      <div class="dep-modal-content">
+          <button class="dep-closebtn">
+<svg  class="icon icon-cross "><use xlink:href="symbol-defs.svg#icon-cross"></use></svg>
+</button>
+        
+  <div class="thm" id="thm:ito_isometry_deterministic" style="display: none">
+    <div class="thm_thmheading">
+      <span class="theorem_thmcaption">
+      Theorem
+      </span>
+      <span class="theorem_thmlabel">58</span><span class="theorem_thmtitle">Itô isometry (deterministic)</span></div>
+    <div class="thm_thmcontent"><p>   \(\| \sum _i c_i W(h_i)\| ^2 = \| \sum _i c_i h_i\| ^2_H\). From the isonormal isometry property&#160;[1, 3]. </p>
+</div>
+
+    <a class="latex_link" href="sect0003.html#thm:ito_isometry_deterministic">LaTeX</a>
+    
+    
+  <a class="lean_link lean_decl" href="/find/#doc/ito_isometry_deterministic">Lean</a>
+    
+    
+  
+    
+  </div>
+    
+      </div>
+    </div>
+
+
+    
+    <div class="dep-modal-container" id="thm:leibniz_fBM_modal">
+      <div class="dep-modal-content">
+          <button class="dep-closebtn">
+<svg  class="icon icon-cross "><use xlink:href="symbol-defs.svg#icon-cross"></use></svg>
+</button>
+        
+  <div class="thm" id="thm:leibniz_fBM" style="display: none">
+    <div class="thm_thmheading">
+      <span class="theorem_thmcaption">
+      Theorem
+      </span>
+      <span class="theorem_thmlabel">72</span><span class="theorem_thmtitle">Leibniz for fBM</span></div>
+    <div class="thm_thmcontent"><p>   Leibniz holds for fBM with all \(H \in (0,1)\), including \(H \neq 1/2\) where fBM is not a semimartingale&#160;[1]. </p>
+</div>
+
+    <a class="latex_link" href="sect0004.html#thm:leibniz_fBM">LaTeX</a>
+    
+    
+  <a class="lean_link lean_decl" href="/find/#doc/EnergySpace.leibniz_fBM">Lean</a>
+    
+    
+  
+    
+  </div>
+    
+      </div>
+    </div>
+
+
+    
+    <div class="dep-modal-container" id="thm:leibniz_gaussian_modal">
+      <div class="dep-modal-content">
+          <button class="dep-closebtn">
+<svg  class="icon icon-cross "><use xlink:href="symbol-defs.svg#icon-cross"></use></svg>
+</button>
+        
+  <div class="thm" id="thm:leibniz_gaussian" style="display: none">
+    <div class="thm_thmheading">
+      <span class="theorem_thmcaption">
+      Theorem
+      </span>
+      <span class="theorem_thmlabel">71</span><span class="theorem_thmtitle">Leibniz for Gaussian Volterra</span></div>
+    <div class="thm_thmcontent"><p>   Gaussian processes admit cylindrical structures via Cameron–Martin; apply cylindrical reduction&#160;[1, Theorem&#160;5.3]. </p>
+</div>
+
+    <a class="latex_link" href="sect0004.html#thm:leibniz_gaussian">LaTeX</a>
+    
+    
+  <a class="lean_link lean_decl" href="/find/#doc/EnergySpace.leibniz_gaussian">Lean</a>
+    
+    
+  
+    
+  </div>
+    
+      </div>
+    </div>
+
+
+    
+    <div class="dep-modal-container" id="thm:leibniz_iff_product_rule_modal">
+      <div class="dep-modal-content">
+          <button class="dep-closebtn">
+<svg  class="icon icon-cross "><use xlink:href="symbol-defs.svg#icon-cross"></use></svg>
+</button>
+        
+  <div class="thm" id="thm:leibniz_iff_product_rule" style="display: none">
+    <div class="thm_thmheading">
+      <span class="theorem_thmcaption">
+      Theorem
+      </span>
+      <span class="theorem_thmlabel">34</span><span class="theorem_thmtitle">Leibniz iff product rule</span></div>
+    <div class="thm_thmcontent"><p>   Leibniz \(\Leftrightarrow \) Product Rule. Both directions proved by inner-product testing&#160;[1, Theorem&#160;5.5]. </p>
+</div>
+
+    <a class="latex_link" href="sect0002.html#thm:leibniz_iff_product_rule">LaTeX</a>
+    
+    
+  <a class="lean_link lean_decl" href="/find/#doc/EnergySpace.leibniz_iff_product_rule">Lean</a>
+    
+    
+  
+    
+  </div>
+    
+      </div>
+    </div>
+
+
+    
+    <div class="dep-modal-container" id="thm:leibniz_stochastic_volatility_unbounded_modal">
+      <div class="dep-modal-content">
+          <button class="dep-closebtn">
+<svg  class="icon icon-cross "><use xlink:href="symbol-defs.svg#icon-cross"></use></svg>
+</button>
+        
+  <div class="thm" id="thm:leibniz_stochastic_volatility_unbounded" style="display: none">
+    <div class="thm_thmheading">
+      <span class="theorem_thmcaption">
+      Theorem
+      </span>
+      <span class="theorem_thmlabel">40</span><span class="theorem_thmtitle">Leibniz for stochastic volatility (unbounded)</span></div>
+    <div class="thm_thmcontent"><p>   If \(D_M F = \sigma ^{-1} \cdot D^W F\) and \(D^W\) satisfies Leibniz, then \(D_M\) satisfies Leibniz. The transfer formula + Brownian Leibniz + smul algebra&#160;[1, Theorem&#160;D]. </p>
+</div>
+
+    <a class="latex_link" href="sect0002.html#thm:leibniz_stochastic_volatility_unbounded">LaTeX</a>
+    
+    
+  <a class="lean_link lean_decl" href="/find/#doc/leibniz_stochastic_volatility_unbounded">Lean</a>
+    
+    
+  
+    
+  </div>
+    
+      </div>
+    </div>
+
+
+    
+    <div class="dep-modal-container" id="thm:log_sobolev_1d_modal">
+      <div class="dep-modal-content">
+          <button class="dep-closebtn">
+<svg  class="icon icon-cross "><use xlink:href="symbol-defs.svg#icon-cross"></use></svg>
+</button>
+        
+  <div class="thm" id="thm:log_sobolev_1d" style="display: none">
+    <div class="thm_thmheading">
+      <span class="theorem_thmcaption">
+      Theorem
+      </span>
+      <span class="theorem_thmlabel">80</span><span class="theorem_thmtitle">1D log-Sobolev</span></div>
+    <div class="thm_thmcontent"><p>   \(\mathrm{Ent}_\gamma (f^2) \leq 2 \int (f')^2 \,  d\gamma \) with sharp constant \(C = 2\). Derived from the Bakry–Émery axiom&#160;[1]. </p>
+</div>
+
+    <a class="latex_link" href="sect0004.html#thm:log_sobolev_1d">LaTeX</a>
+    
+    
+  <a class="lean_link lean_decl" href="/find/#doc/log_sobolev_1d">Lean</a>
+    
+    
+  
+    
+  </div>
+    
+      </div>
+    </div>
+
+
+    
+    <div class="dep-modal-container" id="thm:main_pipeline_modal">
+      <div class="dep-modal-content">
+          <button class="dep-closebtn">
+<svg  class="icon icon-cross "><use xlink:href="symbol-defs.svg#icon-cross"></use></svg>
+</button>
+        
+  <div class="thm" id="thm:main_pipeline" style="display: none">
+    <div class="thm_thmheading">
+      <span class="theorem_thmcaption">
+      Theorem
+      </span>
+      <span class="theorem_thmlabel">39</span><span class="theorem_thmtitle">Main pipeline</span></div>
+    <div class="thm_thmcontent"><p>   From PRP + isometry + cylindrical structure + smooth calculus: both Clark–Ocone and the Itô decomposition hold. This captures the paper’s entire contribution as a formal implication&#160;[1]. </p>
+</div>
+
+    <a class="latex_link" href="sect0002.html#thm:main_pipeline">LaTeX</a>
+    
+    
+  <a class="lean_link lean_decl" href="/find/#doc/main_pipeline">Lean</a>
+    
+    
+  
+    
+  </div>
+    
+      </div>
+    </div>
+
+
+    
+    <div class="dep-modal-container" id="thm:malliavin_of_smooth_modal">
+      <div class="dep-modal-content">
+          <button class="dep-closebtn">
+<svg  class="icon icon-cross "><use xlink:href="symbol-defs.svg#icon-cross"></use></svg>
+</button>
+        
+  <div class="thm" id="thm:malliavin_of_smooth" style="display: none">
+    <div class="thm_thmheading">
+      <span class="theorem_thmcaption">
+      Theorem
+      </span>
+      <span class="theorem_thmlabel">51</span><span class="theorem_thmtitle">Malliavin of smooth</span></div>
+    <div class="thm_thmcontent"><p>   \(D(\varphi (W(h))) = \varphi '(W(h)) \cdot h\) for smooth \(\varphi \) and \(h \in H\). Special case of the cylindrical construction with \(n = 1\)&#160;[3]. </p>
+</div>
+
+    <a class="latex_link" href="sect0003.html#thm:malliavin_of_smooth">LaTeX</a>
+    
+    
+  <a class="lean_link lean_decl" href="/find/#doc/malliavin_of_smooth">Lean</a>
+    
+    
+  
+    
+  </div>
+    
+      </div>
+    </div>
+
+
+    
+    <div class="dep-modal-container" id="thm:numberOperator_nonneg_modal">
+      <div class="dep-modal-content">
+          <button class="dep-closebtn">
+<svg  class="icon icon-cross "><use xlink:href="symbol-defs.svg#icon-cross"></use></svg>
+</button>
+        
+  <div class="thm" id="thm:numberOperator_nonneg" style="display: none">
+    <div class="thm_thmheading">
+      <span class="theorem_thmcaption">
+      Theorem
+      </span>
+      <span class="theorem_thmlabel">77</span><span class="theorem_thmtitle">Number operator is nonneg</span></div>
+    <div class="thm_thmcontent"><p>   \(\langle Nu, u \rangle = \| \delta u\| ^2 \geq 0\)&#160;[3]. </p>
+</div>
+
+    <a class="latex_link" href="sect0004.html#thm:numberOperator_nonneg">LaTeX</a>
+    
+    
+  <a class="lean_link lean_decl" href="/find/#doc/operatorDerivative_isClosed">Lean</a>
+    
+    
+  
+    
+  </div>
+    
+      </div>
+    </div>
+
+
+    
+    <div class="dep-modal-container" id="thm:numberOperator_selfadj_modal">
+      <div class="dep-modal-content">
+          <button class="dep-closebtn">
+<svg  class="icon icon-cross "><use xlink:href="symbol-defs.svg#icon-cross"></use></svg>
+</button>
+        
+  <div class="thm" id="thm:numberOperator_selfadj" style="display: none">
+    <div class="thm_thmheading">
+      <span class="theorem_thmcaption">
+      Theorem
+      </span>
+      <span class="theorem_thmlabel">76</span><span class="theorem_thmtitle">Number operator is self-adjoint</span></div>
+    <div class="thm_thmcontent"><p>   \(\langle Nu, v \rangle = \langle u, Nv \rangle \). From \(\langle D(\delta u), v \rangle = \langle \delta u, \delta v \rangle = \langle u, D(\delta v) \rangle \)&#160;[3]. </p>
+</div>
+
+    <a class="latex_link" href="sect0004.html#thm:numberOperator_selfadj">LaTeX</a>
+    
+    
+  <a class="lean_link lean_decl" href="/find/#doc/operatorDerivative_adjoint_identity">Lean</a>
+    
+    
+  
+    
+  </div>
+    
+      </div>
+    </div>
+
+
+    
+    <div class="dep-modal-container" id="thm:operator_ito_decomposition_unbounded_modal">
+      <div class="dep-modal-content">
+          <button class="dep-closebtn">
+<svg  class="icon icon-cross "><use xlink:href="symbol-defs.svg#icon-cross"></use></svg>
+</button>
+        
+  <div class="thm" id="thm:operator_ito_decomposition_unbounded" style="display: none">
+    <div class="thm_thmheading">
+      <span class="theorem_thmcaption">
+      Theorem
+      </span>
+      <span class="theorem_thmlabel">38</span><span class="theorem_thmtitle">Itô decomposition (unbounded)</span></div>
+    <div class="thm_thmcontent"><p>   \(\delta (\varphi '(Y) \cdot \Pi DY) = \varphi '(Y) \cdot \delta (\Pi DY) - \varphi ''(Y) \cdot \langle Y \rangle \). Proved from Leibniz \(\Rightarrow \) product rule + chain rule&#160;[1, Theorem&#160;C]. </p>
+</div>
+
+    <a class="latex_link" href="sect0002.html#thm:operator_ito_decomposition_unbounded">LaTeX</a>
+    
+    
+  <a class="lean_link lean_decl" href="/find/#doc/operator_ito_decomposition_unbounded">Lean</a>
+    
+    
+  
+    
+  </div>
+    
+      </div>
+    </div>
+
+
+    
+    <div class="dep-modal-container" id="thm:operatorDerivative_adjoint_identity_modal">
+      <div class="dep-modal-content">
+          <button class="dep-closebtn">
+<svg  class="icon icon-cross "><use xlink:href="symbol-defs.svg#icon-cross"></use></svg>
+</button>
+        
+  <div class="thm" id="thm:operatorDerivative_adjoint_identity" style="display: none">
+    <div class="thm_thmheading">
+      <span class="theorem_thmcaption">
+      Theorem
+      </span>
+      <span class="theorem_thmlabel">3</span><span class="theorem_thmtitle">Adjoint identity (unbounded)</span></div>
+    <div class="thm_thmcontent"><p>   For \(F \in \mathrm{dom}(D)\) and \(u \in \mathrm{dom}(\delta )\): \(\langle D F, u \rangle = \langle F, \delta u \rangle \). This is the definition of \(D\) via Riesz, proved by Mathlib. </p>
+</div>
+
+    <a class="latex_link" href="sect0001.html#thm:operatorDerivative_adjoint_identity">LaTeX</a>
+    
+    
+  <a class="lean_link lean_decl" href="/find/#doc/operatorDerivative_adjoint_identity">Lean</a>
+    
+    
+  
+    
+  </div>
+    
+      </div>
+    </div>
+
+
+    
+    <div class="dep-modal-container" id="thm:operatorDerivative_isClosed_modal">
+      <div class="dep-modal-content">
+          <button class="dep-closebtn">
+<svg  class="icon icon-cross "><use xlink:href="symbol-defs.svg#icon-cross"></use></svg>
+</button>
+        
+  <div class="thm" id="thm:operatorDerivative_isClosed" style="display: none">
+    <div class="thm_thmheading">
+      <span class="theorem_thmcaption">
+      Theorem
+      </span>
+      <span class="theorem_thmlabel">2</span><span class="theorem_thmtitle">D is closed</span></div>
+    <div class="thm_thmcontent"><p>   The operator derivative \(D = \delta ^\dagger \) is a closed operator, automatic from Mathlib’s <span class="ttfamily">LinearPMap.adjoint_isClosed</span>&#160;[1, Proposition&#160;2.7(b)]. </p>
+</div>
+
+    <a class="latex_link" href="sect0001.html#thm:operatorDerivative_isClosed">LaTeX</a>
+    
+    
+  <a class="lean_link lean_decl" href="/find/#doc/operatorDerivative_isClosed">Lean</a>
+    
+    
+  
+    
+  </div>
+    
+      </div>
+    </div>
+
+
+    
+    <div class="dep-modal-container" id="thm:orthogonal_projection_identity_modal">
+      <div class="dep-modal-content">
+          <button class="dep-closebtn">
+<svg  class="icon icon-cross "><use xlink:href="symbol-defs.svg#icon-cross"></use></svg>
+</button>
+        
+  <div class="thm" id="thm:orthogonal_projection_identity" style="display: none">
+    <div class="thm_thmheading">
+      <span class="theorem_thmcaption">
+      Theorem
+      </span>
+      <span class="theorem_thmlabel">84</span><span class="theorem_thmtitle">Orthogonal projection identity</span></div>
+    <div class="thm_thmcontent"><p>  \(\langle v, Pv \rangle = \langle Pv, Pv \rangle \) for an idempotent self-adjoint \(P\)&#160;[1, Lemma&#160;6.3]. </p>
+</div>
+
+    <a class="latex_link" href="sect0004.html#thm:orthogonal_projection_identity">LaTeX</a>
+    
+    
+  <a class="lean_link lean_decl" href="/find/#doc/orthogonal_projection_identity">Lean</a>
+    
+    
+  
+    
+  </div>
+    
+      </div>
+    </div>
+
+
+    
+    <div class="dep-modal-container" id="thm:ou_curvature_bound_modal">
+      <div class="dep-modal-content">
+          <button class="dep-closebtn">
+<svg  class="icon icon-cross "><use xlink:href="symbol-defs.svg#icon-cross"></use></svg>
+</button>
+        
+  <div class="thm" id="thm:ou_curvature_bound" style="display: none">
+    <div class="thm_thmheading">
+      <span class="theorem_thmcaption">
+      Theorem
+      </span>
+      <span class="theorem_thmlabel">78</span><span class="theorem_thmtitle">OU curvature bound</span></div>
+    <div class="thm_thmcontent"><p>  \(\Gamma (f, f) \leq \Gamma _2(f, f)\): the Ornstein–Uhlenbeck generator has curvature \(\kappa = 1\). Proved: \((f')^2 \leq (f'')^2 + (f')^2\)&#160;[1]. </p>
+</div>
+
+    <a class="latex_link" href="sect0004.html#thm:ou_curvature_bound">LaTeX</a>
+    
+    
+  <a class="lean_link lean_decl" href="/find/#doc/ou_curvature_bound">Lean</a>
+    
+    
+  
+    
+  </div>
+    
+      </div>
+    </div>
+
+
+    
+    <div class="dep-modal-container" id="thm:PRP_from_full_isometry_modal">
+      <div class="dep-modal-content">
+          <button class="dep-closebtn">
+<svg  class="icon icon-cross "><use xlink:href="symbol-defs.svg#icon-cross"></use></svg>
+</button>
+        
+  <div class="thm" id="thm:PRP_from_full_isometry" style="display: none">
+    <div class="thm_thmheading">
+      <span class="theorem_thmcaption">
+      Theorem
+      </span>
+      <span class="theorem_thmlabel">23</span><span class="theorem_thmtitle">PRP from full isometry</span></div>
+    <div class="thm_thmcontent"><p>   Full isometry + \(\ker (D) \subseteq \mathrm{constants}\) + closed range of \(\delta \) implies PRP. Reduces PRP to functional analysis: the Hilbert space decomposition \(L^2 = \overline{\mathrm{Im}(\delta )} \oplus \ker (D)\)&#160;[1, Theorem&#160;3.3]. </p>
+</div>
+
+    <a class="latex_link" href="sect0001.html#thm:PRP_from_full_isometry">LaTeX</a>
+    
+    
+  <a class="lean_link lean_decl" href="/find/#doc/PRP_from_full_isometry">Lean</a>
+    
+    
+  
+    
+  </div>
+    
+      </div>
+    </div>
+
+
+    
+    <div class="dep-modal-container" id="thm:representer_rigidity_modal">
+      <div class="dep-modal-content">
+          <button class="dep-closebtn">
+<svg  class="icon icon-cross "><use xlink:href="symbol-defs.svg#icon-cross"></use></svg>
+</button>
+        
+  <div class="thm" id="thm:representer_rigidity" style="display: none">
+    <div class="thm_thmheading">
+      <span class="theorem_thmcaption">
+      Theorem
+      </span>
+      <span class="theorem_thmlabel">73</span><span class="theorem_thmtitle">Representer rigidity</span></div>
+    <div class="thm_thmcontent"><p>   With deterministic representers: \(\mathbb {E}[\langle DF, u \rangle ] = \sum _i \mathbb {E}[\partial _i F] \cdot \mathbb {E}[\langle \kappa _i, u \rangle ]\). The expectation factorizes&#160;[1, Theorem&#160;6.1]. </p>
+</div>
+
+    <a class="latex_link" href="sect0004.html#thm:representer_rigidity">LaTeX</a>
+    
+    
+  <a class="lean_link lean_decl" href="/find/#doc/EnergySpace.representer_rigidity">Lean</a>
+    
+    
+  
+    
+  </div>
+    
+      </div>
+    </div>
+
+
+    
+    <div class="dep-modal-container" id="thm:stein_implies_adjoint_identity_modal">
+      <div class="dep-modal-content">
+          <button class="dep-closebtn">
+<svg  class="icon icon-cross "><use xlink:href="symbol-defs.svg#icon-cross"></use></svg>
+</button>
+        
+  <div class="thm" id="thm:stein_implies_adjoint_identity" style="display: none">
+    <div class="thm_thmheading">
+      <span class="theorem_thmcaption">
+      Theorem
+      </span>
+      <span class="theorem_thmlabel">50</span><span class="theorem_thmtitle">Stein implies adjoint identity</span></div>
+    <div class="thm_thmcontent"><p>   \(\langle DF, \mathrm{const}_1 \cdot h \rangle _{L^2(\Omega ; H)} = \langle F, W(h) \rangle _{L^2(\Omega )}\) for cylindrical \(F\). The adjoint identity derived from Stein’s lemma&#160;[1, 3]. </p>
+</div>
+
+    <a class="latex_link" href="sect0003.html#thm:stein_implies_adjoint_identity">LaTeX</a>
+    
+    
+  <a class="lean_link lean_decl" href="/find/#doc/stein_implies_adjoint_identity">Lean</a>
+    
+    
+  
+    
+  </div>
+    
+      </div>
+    </div>
+
+
+    
+    <div class="dep-modal-container" id="thm:stein_lemma_1d_modal">
+      <div class="dep-modal-content">
+          <button class="dep-closebtn">
+<svg  class="icon icon-cross "><use xlink:href="symbol-defs.svg#icon-cross"></use></svg>
+</button>
+        
+  <div class="thm" id="thm:stein_lemma_1d" style="display: none">
+    <div class="thm_thmheading">
+      <span class="theorem_thmcaption">
+      Theorem
+      </span>
+      <span class="theorem_thmlabel">46</span><span class="theorem_thmtitle">1D Stein’s lemma</span></div>
+    <div class="thm_thmcontent"><p>   \(\int f(x) \cdot x \,  d\gamma (x) = \int f'(x) \,  d\gamma (x)\) for \(\gamma = \mathcal{N}(0,1)\). Proved via integration by parts using \(\varphi ' = -x\varphi \)&#160;[3]. </p>
+</div>
+
+    <a class="latex_link" href="sect0003.html#thm:stein_lemma_1d">LaTeX</a>
+    
+    
+  <a class="lean_link lean_decl" href="/find/#doc/stein_lemma_1d">Lean</a>
+    
+    
+  
+    
+  </div>
+    
+      </div>
+    </div>
+
+
+    
+    <div class="dep-modal-container" id="thm:steinFromGaussian_modal">
+      <div class="dep-modal-content">
+          <button class="dep-closebtn">
+<svg  class="icon icon-cross "><use xlink:href="symbol-defs.svg#icon-cross"></use></svg>
+</button>
+        
+  <div class="thm" id="thm:steinFromGaussian" style="display: none">
+    <div class="thm_thmheading">
+      <span class="theorem_thmcaption">
+      Theorem
+      </span>
+      <span class="theorem_thmlabel">48</span><span class="theorem_thmtitle">Stein from Gaussian</span></div>
+    <div class="thm_thmcontent"><p>   From <span class="ttfamily">IsonormalIsGaussian</span>, construct a <span class="ttfamily">SteinLemma</span> instance. Uses per-coordinate Stein, cylindrical orthogonality, and the orthogonal decomposition \(h = h_\parallel + h_\perp \)&#160;[3]. </p>
+</div>
+
+    <a class="latex_link" href="sect0003.html#thm:steinFromGaussian">LaTeX</a>
+    
+    
+  <a class="lean_link lean_decl" href="/find/#doc/stein_implies_adjoint_identity">Lean</a>
+    
+    
+  
+    
+  </div>
+    
+      </div>
+    </div>
+
+
+    
+    <div class="dep-modal-container" id="thm:stoch_vol_obstruction_modal">
+      <div class="dep-modal-content">
+          <button class="dep-closebtn">
+<svg  class="icon icon-cross "><use xlink:href="symbol-defs.svg#icon-cross"></use></svg>
+</button>
+        
+  <div class="thm" id="thm:stoch_vol_obstruction" style="display: none">
+    <div class="thm_thmheading">
+      <span class="theorem_thmcaption">
+      Theorem
+      </span>
+      <span class="theorem_thmlabel">74</span><span class="theorem_thmtitle">Stochastic volatility obstruction</span></div>
+    <div class="thm_thmcontent"><p>   If \(\sigma \) is stochastic and Brownian representers are nondegenerate, then \(M\)-representers are not deterministic. Contrapositive: deterministic \(M\)-representers force \(\mathrm{pip}(\kappa _i^W, u) = 0\), contradicting nondegeneracy&#160;[1, Theorem&#160;E]. </p>
+</div>
+
+    <a class="latex_link" href="sect0004.html#thm:stoch_vol_obstruction">LaTeX</a>
+    
+    
+  <a class="lean_link lean_decl" href="/find/#doc/EnergySpace.stoch_vol_obstruction">Lean</a>
+    
+    
+  
+    
+  </div>
+    
+      </div>
+    </div>
+
+
+    
+    <div class="dep-modal-container" id="thm:stochastic_fubini_modal">
+      <div class="dep-modal-content">
+          <button class="dep-closebtn">
+<svg  class="icon icon-cross "><use xlink:href="symbol-defs.svg#icon-cross"></use></svg>
+</button>
+        
+  <div class="thm" id="thm:stochastic_fubini" style="display: none">
+    <div class="thm_thmheading">
+      <span class="theorem_thmcaption">
+      Theorem
+      </span>
+      <span class="theorem_thmlabel">65</span><span class="theorem_thmtitle">Stochastic Fubini</span></div>
+    <div class="thm_thmcontent"><p>   \(\int _T \delta (u(t)) \,  d\mu (t) = \delta (\int _T u(t) \,  d\mu (t))\). In the bounded framework, \(\delta \) is a CLM and CLMs commute with Bochner integration&#160;[1, Remark&#160;3.6]. </p>
+</div>
+
+    <a class="latex_link" href="sect0004.html#thm:stochastic_fubini">LaTeX</a>
+    
+    
+  <a class="lean_link lean_decl" href="/find/#doc/stochastic_fubini">Lean</a>
+    
+    
+  
+    
+  </div>
+    
+      </div>
+    </div>
+
+
+    
+    <div class="dep-modal-container" id="thm:stochastic_fubini_D_modal">
+      <div class="dep-modal-content">
+          <button class="dep-closebtn">
+<svg  class="icon icon-cross "><use xlink:href="symbol-defs.svg#icon-cross"></use></svg>
+</button>
+        
+  <div class="thm" id="thm:stochastic_fubini_D" style="display: none">
+    <div class="thm_thmheading">
+      <span class="theorem_thmcaption">
+      Theorem
+      </span>
+      <span class="theorem_thmlabel">66</span><span class="theorem_thmtitle">Stochastic Fubini for D</span></div>
+    <div class="thm_thmcontent"><p>   \(D(\int _T F(t) \,  d\mu (t)) = \int _T D(F(t)) \,  d\mu (t)\). Same principle: \(D\) is also a CLM&#160;[1]. </p>
+</div>
+
+    <a class="latex_link" href="sect0004.html#thm:stochastic_fubini_D">LaTeX</a>
+    
+    
+  <a class="lean_link lean_decl" href="/find/#doc/stochastic_fubini_D">Lean</a>
+    
+    
+  
+    
+  </div>
+    
+      </div>
+    </div>
+
+
+    
+    <div class="dep-modal-container" id="thm:UnboundedEnergySpace.D_adjoint_modal">
+      <div class="dep-modal-content">
+          <button class="dep-closebtn">
+<svg  class="icon icon-cross "><use xlink:href="symbol-defs.svg#icon-cross"></use></svg>
+</button>
+        
+  <div class="thm" id="thm:UnboundedEnergySpace.D_adjoint" style="display: none">
+    <div class="thm_thmheading">
+      <span class="theorem_thmcaption">
+      Theorem
+      </span>
+      <span class="theorem_thmlabel">7</span><span class="theorem_thmtitle">Adjoint identity (energy space)</span></div>
+    <div class="thm_thmcontent"><p>   \(\langle D F, u \rangle = \langle F, \delta u \rangle \) for \(F \in \mathrm{dom}(D)\), \(u \in \mathrm{dom}(\delta )\). </p>
+</div>
+
+    <a class="latex_link" href="sect0001.html#thm:UnboundedEnergySpace.D_adjoint">LaTeX</a>
+    
+    
+  <a class="lean_link lean_decl" href="/find/#doc/UnboundedEnergySpace.D_adjoint">Lean</a>
+    
+    
+  
+    
+  </div>
+    
+      </div>
+    </div>
+
+
+    
+    <div class="dep-modal-container" id="thm:UnboundedEnergySpace.D_isClosed_modal">
+      <div class="dep-modal-content">
+          <button class="dep-closebtn">
+<svg  class="icon icon-cross "><use xlink:href="symbol-defs.svg#icon-cross"></use></svg>
+</button>
+        
+  <div class="thm" id="thm:UnboundedEnergySpace.D_isClosed" style="display: none">
+    <div class="thm_thmheading">
+      <span class="theorem_thmcaption">
+      Theorem
+      </span>
+      <span class="theorem_thmlabel">6</span><span class="theorem_thmtitle">D is closed (energy space)</span></div>
+    <div class="thm_thmcontent"><p>   \(D\) is a closed operator. From Mathlib&#160;[1, Proposition&#160;2.7(b)]. </p>
+</div>
+
+    <a class="latex_link" href="sect0001.html#thm:UnboundedEnergySpace.D_isClosed">LaTeX</a>
+    
+    
+  <a class="lean_link lean_decl" href="/find/#doc/UnboundedEnergySpace.D_isClosed">Lean</a>
+    
+    
+  
+    
+  </div>
+    
+      </div>
+    </div>
+
+
+    
+    <div class="dep-modal-container" id="thm:variance_identity_unbounded_modal">
+      <div class="dep-modal-content">
+          <button class="dep-closebtn">
+<svg  class="icon icon-cross "><use xlink:href="symbol-defs.svg#icon-cross"></use></svg>
+</button>
+        
+  <div class="thm" id="thm:variance_identity_unbounded" style="display: none">
+    <div class="thm_thmheading">
+      <span class="theorem_thmcaption">
+      Theorem
+      </span>
+      <span class="theorem_thmlabel">12</span><span class="theorem_thmtitle">Variance identity (unbounded)</span></div>
+    <div class="thm_thmcontent"><p>   \(\| F - \mathbb {E}[F]\| ^2 = \| \Pi DF\| ^2\). From Clark–Ocone (\(F - \mathbb {E}[F] = \delta (\Pi DF)\)) and the isometry condition&#160;[1, Corollary&#160;3.5]. </p>
+</div>
+
+    <a class="latex_link" href="sect0001.html#thm:variance_identity_unbounded">LaTeX</a>
+    
+    
+  <a class="lean_link lean_decl" href="/find/#doc/variance_identity_unbounded">Lean</a>
+    
+    
+  
+    
+  </div>
+    
+      </div>
+    </div>
+</div>
+</div> <!-- content -->
+</div> <!-- wrapper -->
+<script src="js/jquery.min.js" type="text/javascript"></script>
+
+<script src="js/d3.min.js"></script>
+<script src="js/hpcc.min.js"></script>
+<script src="js/d3-graphviz.js"></script>
+
+<script type="text/javascript">
+const graphContainer = d3.select("#graph");
+const width = graphContainer.node().clientWidth;
+const height = graphContainer.node().clientHeight;
+
+
+graphContainer.graphviz({useWorker: true})
+    .width(width)
+    .height(height)
+    .fit(true)
+    .renderDot(`digraph {  rankdir=TB;  node [style=filled];  "def:EnergySpace" [label="EnergySpace", shape="ellipse", style="", color="green"];  "def:PRP" [label="PRP", shape="ellipse", style="", color="green"];  "def:intrinsic_bracket_unbounded" [label="intrinsic_bracket_unbounded", shape="ellipse", style="", color="green"];  "thm:ibp_rep" [label="ibp_rep", shape="ellipse", style="filled", color="green", fillcolor="#9CEC8B"];  "thm:ito_formula_time_indexed" [label="ito_formula_time_indexed", shape="ellipse", style="filled", color="green", fillcolor="#9CEC8B"];  "def:UnboundedEnergySpace.D" [label="UnboundedEnergySpace.D", shape="ellipse", style="", color="green"];  "thm:operatorDerivative_isClosed" [label="operatorDerivative_isClosed", shape="ellipse", style="filled", color="green", fillcolor="#9CEC8B"];  "thm:D_linear" [label="D_linear", shape="ellipse", style="filled", color="green", fillcolor="#9CEC8B"];  "thm:leibniz_stochastic_volatility_unbounded" [label="leibniz_stochastic_volatility_unbounded", shape="ellipse", style="filled", color="green", fillcolor="#9CEC8B"];  "def:malliavin_derivative_of_cylindrical" [label="malliavin_derivative_of_cylindrical", shape="ellipse", style="", color="green"];  "def:intrinsic_bracket" [label="intrinsic_bracket", shape="ellipse", style="", color="green"];  "thm:variance_identity_unbounded" [label="variance_identity_unbounded", shape="ellipse", style="filled", color="green", fillcolor="#9CEC8B"];  "thm:PRP_from_full_isometry" [label="PRP_from_full_isometry", shape="ellipse", style="filled", color="green", fillcolor="#9CEC8B"];  "thm:main_pipeline" [label="main_pipeline", shape="ellipse", style="filled", color="green", fillcolor="#9CEC8B"];  "thm:UnboundedEnergySpace.D_isClosed" [label="UnboundedEnergySpace.D_isClosed", shape="ellipse", style="filled", color="green", fillcolor="#9CEC8B"];  "def:IsometryCondition" [label="IsometryCondition", shape="ellipse", style="", color="green"];  "def:bakry_emery_log_sobolev" [label="bakry_emery_log_sobolev", shape="ellipse", style="", color="blue"];  "thm:stein_implies_adjoint_identity" [label="stein_implies_adjoint_identity", shape="ellipse", style="filled", color="green", fillcolor="#9CEC8B"];  "thm:gaussianPDFReal_deriv'" [label="gaussianPDFReal_deriv'", shape="ellipse", style="filled", color="green", fillcolor="#1CAC78"];  "def:operatorDerivative" [label="operatorDerivative", shape="ellipse", style="", color="green"];  "thm:stoch_vol_obstruction" [label="stoch_vol_obstruction", shape="ellipse", style="filled", color="green", fillcolor="#9CEC8B"];  "def:ProductRule" [label="ProductRule", shape="ellipse", style="", color="green"];  "def:IsonormalIsGaussian" [label="IsonormalIsGaussian", shape="ellipse", style="", color="green"];  "thm:gkw_orthogonality_unbounded" [label="gkw_orthogonality_unbounded", shape="ellipse", style="filled", color="green", fillcolor="#9CEC8B"];  "thm:ibp_rep_unbounded" [label="ibp_rep_unbounded", shape="ellipse", style="filled", color="green", fillcolor="#9CEC8B"];  "thm:adjoint_identity_simple" [label="adjoint_identity_simple", shape="ellipse", style="filled", color="green", fillcolor="#9CEC8B"];  "def:brownianEnergySpace" [label="brownianEnergySpace", shape="ellipse", style="", color="green"];  "thm:leibniz_iff_product_rule" [label="leibniz_iff_product_rule", shape="ellipse", style="filled", color="green", fillcolor="#9CEC8B"];  "thm:ito_formula_bounded" [label="ito_formula_bounded", shape="ellipse", style="filled", color="green", fillcolor="#9CEC8B"];  "thm:numberOperator_nonneg" [label="numberOperator_nonneg", shape="ellipse", style="filled", color="green", fillcolor="#9CEC8B"];  "def:PRP_unbounded" [label="PRP_unbounded", shape="ellipse", style="", color="green"];  "def:skorokhod_simple_det" [label="skorokhod_simple_det", shape="ellipse", style="", color="green"];  "thm:ito_adjoint_level1" [label="ito_adjoint_level1", shape="ellipse", style="filled", color="green", fillcolor="#9CEC8B"];  "thm:stochastic_fubini_D" [label="stochastic_fubini_D", shape="ellipse", style="filled", color="green", fillcolor="#9CEC8B"];  "thm:leibniz_fBM" [label="leibniz_fBM", shape="ellipse", style="filled", color="green", fillcolor="#9CEC8B"];  "def:CylindricalStructure" [label="CylindricalStructure", shape="ellipse", style="", color="green"];  "def:LeibnizCondition_unbounded" [label="LeibnizCondition_unbounded", shape="ellipse", style="", color="green"];  "thm:UnboundedEnergySpace.D_adjoint" [label="UnboundedEnergySpace.D_adjoint", shape="ellipse", style="filled", color="green", fillcolor="#9CEC8B"];  "thm:isonormal_memLp_any" [label="isonormal_memLp_any", shape="ellipse", style="filled", color="green", fillcolor="#9CEC8B"];  "def:UnboundedCylindricalStructure" [label="UnboundedCylindricalStructure", shape="ellipse", style="", color="green"];  "thm:malliavin_of_smooth" [label="malliavin_of_smooth", shape="ellipse", style="filled", color="green", fillcolor="#9CEC8B"];  "thm:cylindrical_implies_leibniz_unbounded" [label="cylindrical_implies_leibniz_unbounded", shape="ellipse", style="filled", color="green", fillcolor="#9CEC8B"];  "thm:operator_ito_decomposition_unbounded" [label="operator_ito_decomposition_unbounded", shape="ellipse", style="filled", color="green", fillcolor="#9CEC8B"];  "thm:stochastic_fubini" [label="stochastic_fubini", shape="ellipse", style="filled", color="green", fillcolor="#9CEC8B"];  "thm:log_sobolev_1d" [label="log_sobolev_1d", shape="ellipse", style="filled", color="green", fillcolor="#9CEC8B"];  "def:EnergySpace.D" [label="EnergySpace.D", shape="ellipse", style="", color="green"];  "thm:ito_correction_concrete" [label="ito_correction_concrete", shape="ellipse", style="filled", color="green", fillcolor="#9CEC8B"];  "thm:ito_formula_with_clark_ocone" [label="ito_formula_with_clark_ocone", shape="ellipse", style="filled", color="green", fillcolor="#9CEC8B"];  "thm:D_const" [label="D_const", shape="ellipse", style="filled", color="green", fillcolor="#9CEC8B"];  "thm:steinFromGaussian" [label="steinFromGaussian", shape="ellipse", style="filled", color="green", fillcolor="#9CEC8B"];  "thm:complete_stochastic_calculus" [label="complete_stochastic_calculus", shape="ellipse", style="filled", color="green", fillcolor="#9CEC8B"];  "thm:ito_isometry_deterministic" [label="ito_isometry_deterministic", shape="ellipse", style="filled", color="green", fillcolor="#9CEC8B"];  "thm:ito_formula_integrated" [label="ito_formula_integrated", shape="ellipse", style="filled", color="green", fillcolor="#9CEC8B"];  "thm:representer_rigidity" [label="representer_rigidity", shape="ellipse", style="filled", color="green", fillcolor="#9CEC8B"];  "def:FullIsometryCondition" [label="FullIsometryCondition", shape="ellipse", style="", color="green"];  "def:numberOperator" [label="numberOperator", shape="ellipse", style="", color="green"];  "thm:D_unique" [label="D_unique", shape="ellipse", style="filled", color="green", fillcolor="#9CEC8B"];  "thm:ito_adjoint_level2" [label="ito_adjoint_level2", shape="ellipse", style="filled", color="green", fillcolor="#9CEC8B"];  "def:ItoProcess" [label="ItoProcess", shape="ellipse", style="", color="green"];  "thm:cylindrical_implies_leibniz" [label="cylindrical_implies_leibniz", shape="ellipse", style="filled", color="green", fillcolor="#9CEC8B"];  "def:IsometryCondition_unbounded" [label="IsometryCondition_unbounded", shape="ellipse", style="", color="green"];  "thm:clark_ocone_unbounded" [label="clark_ocone_unbounded", shape="ellipse", style="filled", color="green", fillcolor="#9CEC8B"];  "thm:adjoint_identity" [label="adjoint_identity", shape="ellipse", style="filled", color="green", fillcolor="#9CEC8B"];  "def:SimpleProcess" [label="SimpleProcess", shape="ellipse", style="", color="green"];  "def:UnboundedEnergySpace" [label="UnboundedEnergySpace", shape="ellipse", style="", color="green"];  "thm:stein_lemma_1d" [label="stein_lemma_1d", shape="ellipse", style="filled", color="green", fillcolor="#1CAC78"];  "thm:numberOperator_selfadj" [label="numberOperator_selfadj", shape="ellipse", style="filled", color="green", fillcolor="#9CEC8B"];  "thm:orthogonal_projection_identity" [label="orthogonal_projection_identity", shape="ellipse", style="filled", color="green", fillcolor="#1CAC78"];  "thm:bounded_unbounded_adjoint_agree" [label="bounded_unbounded_adjoint_agree", shape="ellipse", style="filled", color="green", fillcolor="#1CAC78"];  "thm:cylindrical_leibniz_unbounded" [label="cylindrical_leibniz_unbounded", shape="ellipse", style="filled", color="green", fillcolor="#9CEC8B"];  "thm:bilinear_identity_extends_by_density" [label="bilinear_identity_extends_by_density", shape="ellipse", style="filled", color="green", fillcolor="#1CAC78"];  "thm:leibniz_gaussian" [label="leibniz_gaussian", shape="ellipse", style="filled", color="green", fillcolor="#9CEC8B"];  "def:SteinLemma" [label="SteinLemma", shape="ellipse", style="", color="green"];  "thm:chain_rule_pow" [label="chain_rule_pow", shape="ellipse", style="filled", color="green", fillcolor="#9CEC8B"];  "thm:gaussian_has_all_moments" [label="gaussian_has_all_moments", shape="ellipse", style="filled", color="green", fillcolor="#1CAC78"];  "def:CylindricalFunctional" [label="CylindricalFunctional", shape="ellipse", style="", color="green"];  "thm:chain_rule_sq" [label="chain_rule_sq", shape="ellipse", style="filled", color="green", fillcolor="#9CEC8B"];  "thm:cylindrical_chain_rule" [label="cylindrical_chain_rule", shape="ellipse", style="filled", color="green", fillcolor="#9CEC8B"];  "def:IsonormalProcess" [label="IsonormalProcess", shape="ellipse", style="", color="green"];  "thm:operatorDerivative_adjoint_identity" [label="operatorDerivative_adjoint_identity", shape="ellipse", style="filled", color="green", fillcolor="#9CEC8B"];  "thm:gubinelli_base_invariance" [label="gubinelli_base_invariance", shape="ellipse", style="filled", color="green", fillcolor="#1CAC78"];  "thm:ou_curvature_bound" [label="ou_curvature_bound", shape="ellipse", style="filled", color="green", fillcolor="#1CAC78"];  "def:LeibnizCondition" [label="LeibnizCondition", shape="ellipse", style="", color="green"];  "def:GaussianVolterra" [label="GaussianVolterra", shape="ellipse", style="", color="green"];  "thm:adjoint_identity" -> "thm:numberOperator_selfadj" [style="dashed"];  "def:EnergySpace" -> "def:brownianEnergySpace" [style="dashed"];  "def:SteinLemma" -> "thm:steinFromGaussian" [style="dashed"];  "def:UnboundedEnergySpace.D" -> "def:intrinsic_bracket_unbounded" [style="dashed"];  "thm:ito_isometry_deterministic" -> "thm:complete_stochastic_calculus" [style="dashed"];  "def:CylindricalFunctional" -> "def:SteinLemma" [style="dashed"];  "def:IsonormalProcess" -> "def:skorokhod_simple_det" [style="dashed"];  "def:UnboundedEnergySpace" -> "def:UnboundedEnergySpace.D" [style="dashed"];  "def:UnboundedCylindricalStructure" -> "thm:ibp_rep_unbounded" [style="dashed"];  "thm:cylindrical_implies_leibniz" -> "thm:leibniz_gaussian" [style="dashed"];  "def:CylindricalFunctional" -> "def:malliavin_derivative_of_cylindrical" [style="dashed"];  "thm:stochastic_fubini" -> "thm:ito_formula_integrated" [style="dashed"];  "def:UnboundedEnergySpace" -> "def:UnboundedCylindricalStructure" [style="dashed"];  "def:UnboundedEnergySpace" -> "def:IsometryCondition_unbounded" [style="dashed"];  "thm:gaussian_has_all_moments" -> "thm:isonormal_memLp_any" [style="dashed"];  "def:UnboundedCylindricalStructure" -> "thm:cylindrical_implies_leibniz_unbounded" [style="dashed"];  "def:EnergySpace.D" -> "thm:adjoint_identity" [style="dashed"];  "def:LeibnizCondition" -> "thm:chain_rule_sq" [style="dashed"];  "def:LeibnizCondition" -> "thm:chain_rule_pow" [style="dashed"];  "thm:stein_implies_adjoint_identity" -> "thm:complete_stochastic_calculus" [style="dashed"];  "thm:malliavin_of_smooth" -> "thm:ito_adjoint_level1" [style="dashed"];  "def:ProductRule" -> "thm:leibniz_iff_product_rule" [style="dashed"];  "def:CylindricalStructure" -> "thm:representer_rigidity" [style="dashed"];  "def:LeibnizCondition" -> "thm:leibniz_iff_product_rule" [style="dashed"];  "thm:D_const" -> "thm:PRP_from_full_isometry" [style="dashed"];  "thm:ibp_rep" -> "thm:representer_rigidity" [style="dashed"];  "def:PRP_unbounded" -> "thm:clark_ocone_unbounded" [style="dashed"];  "def:operatorDerivative" -> "thm:operatorDerivative_isClosed" [style="dashed"];  "def:FullIsometryCondition" -> "thm:PRP_from_full_isometry" [style="dashed"];  "def:IsometryCondition_unbounded" -> "thm:gkw_orthogonality_unbounded" [style="dashed"];  "thm:ito_formula_bounded" -> "thm:ito_formula_with_clark_ocone" [style="dashed"];  "def:malliavin_derivative_of_cylindrical" -> "thm:adjoint_identity_simple" [style="dashed"];  "thm:ito_formula_bounded" -> "thm:ito_formula_time_indexed" [style="dashed"];  "thm:leibniz_gaussian" -> "thm:leibniz_fBM" [style="dashed"];  "def:EnergySpace" -> "def:ProductRule" [style="dashed"];  "thm:clark_ocone_unbounded" -> "thm:variance_identity_unbounded" [style="dashed"];  "def:numberOperator" -> "thm:numberOperator_nonneg" [style="dashed"];  "def:CylindricalStructure" -> "def:GaussianVolterra" [style="dashed"];  "thm:ito_formula_time_indexed" -> "thm:ito_formula_integrated" [style="dashed"];  "def:numberOperator" -> "thm:numberOperator_selfadj" [style="dashed"];  "def:skorokhod_simple_det" -> "thm:adjoint_identity_simple" [style="dashed"];  "def:EnergySpace" -> "def:PRP" [style="dashed"];  "def:IsometryCondition_unbounded" -> "thm:variance_identity_unbounded" [style="dashed"];  "def:IsonormalIsGaussian" -> "thm:steinFromGaussian" [style="dashed"];  "def:EnergySpace.D" -> "def:numberOperator" [style="dashed"];  "def:LeibnizCondition" -> "thm:ito_formula_bounded" [style="dashed"];  "def:EnergySpace.D" -> "thm:stochastic_fubini_D" [style="dashed"];  "def:EnergySpace" -> "def:EnergySpace.D" [style="dashed"];  "thm:clark_ocone_unbounded" -> "thm:main_pipeline" [style="dashed"];  "def:GaussianVolterra" -> "thm:leibniz_gaussian" [style="dashed"];  "def:EnergySpace.D" -> "thm:D_linear" [style="dashed"];  "def:EnergySpace" -> "def:LeibnizCondition" [style="dashed"];  "def:UnboundedCylindricalStructure" -> "thm:cylindrical_leibniz_unbounded" [style="dashed"];  "def:IsonormalProcess" -> "def:CylindricalFunctional" [style="dashed"];  "def:UnboundedEnergySpace.D" -> "thm:UnboundedEnergySpace.D_isClosed" [style="dashed"];  "def:intrinsic_bracket_unbounded" -> "thm:operator_ito_decomposition_unbounded" [style="dashed"];  "def:IsonormalProcess" -> "thm:ito_isometry_deterministic" [style="dashed"];  "def:SteinLemma" -> "thm:adjoint_identity_simple" [style="dashed"];  "def:intrinsic_bracket" -> "thm:ito_formula_bounded" [style="dashed"];  "thm:cylindrical_leibniz_unbounded" -> "thm:cylindrical_implies_leibniz_unbounded" [style="dashed"];  "def:bakry_emery_log_sobolev" -> "thm:log_sobolev_1d" [style="dashed"];  "def:EnergySpace" -> "def:ItoProcess" [style="dashed"];  "def:IsonormalProcess" -> "thm:isonormal_memLp_any" [style="dashed"];  "thm:adjoint_identity" -> "thm:D_unique" [style="dashed"];  "def:EnergySpace" -> "thm:stochastic_fubini" [style="dashed"];  "def:EnergySpace" -> "def:GaussianVolterra" [style="dashed"];  "def:operatorDerivative" -> "thm:operatorDerivative_adjoint_identity" [style="dashed"];  "thm:adjoint_identity" -> "thm:D_const" [style="dashed"];  "def:EnergySpace" -> "def:FullIsometryCondition" [style="dashed"];  "thm:UnboundedEnergySpace.D_adjoint" -> "thm:gkw_orthogonality_unbounded" [style="dashed"];  "thm:adjoint_identity" -> "thm:ibp_rep" [style="dashed"];  "def:IsometryCondition_unbounded" -> "thm:clark_ocone_unbounded" [style="dashed"];  "thm:gaussianPDFReal_deriv'" -> "thm:stein_lemma_1d" [style="dashed"];  "thm:chain_rule_sq" -> "thm:chain_rule_pow" [style="dashed"];  "def:UnboundedEnergySpace" -> "def:PRP_unbounded" [style="dashed"];  "thm:operator_ito_decomposition_unbounded" -> "thm:main_pipeline" [style="dashed"];  "def:EnergySpace.D" -> "def:intrinsic_bracket" [style="dashed"];  "def:LeibnizCondition_unbounded" -> "thm:leibniz_stochastic_volatility_unbounded" [style="dashed"];  "thm:UnboundedEnergySpace.D_adjoint" -> "thm:ibp_rep_unbounded" [style="dashed"];  "def:EnergySpace" -> "def:CylindricalStructure" [style="dashed"];  "thm:ito_adjoint_level1" -> "thm:ito_adjoint_level2" [style="dashed"];  "def:malliavin_derivative_of_cylindrical" -> "thm:stein_implies_adjoint_identity" [style="dashed"];  "def:SteinLemma" -> "thm:ito_adjoint_level1" [style="dashed"];  "thm:ito_adjoint_level2" -> "thm:ito_correction_concrete" [style="dashed"];  "def:EnergySpace" -> "def:IsometryCondition" [style="dashed"];  "thm:stein_lemma_1d" -> "thm:steinFromGaussian" [style="dashed"];  "thm:ibp_rep_unbounded" -> "thm:cylindrical_leibniz_unbounded" [style="dashed"];  "thm:representer_rigidity" -> "thm:stoch_vol_obstruction" [style="dashed"];  "def:malliavin_derivative_of_cylindrical" -> "thm:cylindrical_chain_rule" [style="dashed"];  "def:malliavin_derivative_of_cylindrical" -> "thm:malliavin_of_smooth" [style="dashed"];  "def:CylindricalStructure" -> "thm:cylindrical_implies_leibniz" [style="dashed"];  "def:IsonormalProcess" -> "def:SteinLemma" [style="dashed"];  "def:CylindricalFunctional" -> "thm:cylindrical_chain_rule" [style="dashed"];  "def:ItoProcess" -> "thm:ito_formula_time_indexed" [style="dashed"];  "thm:leibniz_iff_product_rule" -> "thm:ito_formula_bounded" [style="dashed"];  "def:SteinLemma" -> "thm:stein_implies_adjoint_identity" [style="dashed"];  "thm:isonormal_memLp_any" -> "thm:complete_stochastic_calculus" [style="dashed"];  "def:UnboundedEnergySpace.D" -> "thm:UnboundedEnergySpace.D_adjoint" [style="dashed"];  "def:CylindricalStructure" -> "thm:ibp_rep" [style="dashed"];  "thm:malliavin_of_smooth" -> "thm:complete_stochastic_calculus" [style="dashed"];  "def:UnboundedEnergySpace" -> "def:LeibnizCondition_unbounded" [style="dashed"];  "def:IsonormalProcess" -> "def:IsonormalIsGaussian" [style="dashed"];  "def:LeibnizCondition_unbounded" -> "thm:operator_ito_decomposition_unbounded" [style="dashed"];  "thm:UnboundedEnergySpace.D_adjoint" -> "thm:clark_ocone_unbounded" [style="dashed"];  "thm:adjoint_identity" -> "thm:numberOperator_nonneg" [style="dashed"];}`)
+    .on("end", interactive);
+
+latexLabelEscaper = function(label) {
+  return label.replace(/\./g, '\\.').replace(/:/g, '\\:')
+}
+
+clickNode = function() {
+  $("#statements div").hide()
+  var node_id = $('text', this).text();
+  $('.thm').hide();
+  $('#'+latexLabelEscaper(node_id)).show().children().show();
+}
+function interactive() {
+    $("span#legend_title").on("click", function () {
+           $(this).siblings('dl').toggle();
+        })
+
+    d3.selectAll('.node')
+        .attr('pointer-events', 'fill')
+        .on('click', function () {
+           var title = d3.select(this).selectAll('title').text().trim();
+           $('#statements > div').hide()
+           $('.thm').hide();
+           $('#'+latexLabelEscaper(title)+'_modal').show().children().show().children().show();
+           $('#statements').show()
+        });
+
+    d3.selectAll('.dep-closebtn').on('click', function() {
+        var modal =
+            d3.select(this).node().parentNode.parentNode.parentNode ;
+        d3.select(modal).style('display', 'none');
+    });
+}
+
+</script>
+
+</body>
+</html>
